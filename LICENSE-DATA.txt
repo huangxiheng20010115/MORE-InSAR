@@ -1,0 +1,3 @@
+Original MORE-InSAR data contributions are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+This applies to original contributions for which the MORE-InSAR contributors hold the necessary rights. Third-party terrain, radar observations, auxiliary products and rights in their derivatives are excluded and retain their upstream terms. Preserve the source attribution and modification history. See LICENSING_POLICY.txt and THIRD_PARTY_NOTICES.txt.

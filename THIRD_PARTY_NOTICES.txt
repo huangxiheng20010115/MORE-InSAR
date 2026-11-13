@@ -1,0 +1,6 @@
+MORE-InSAR third-party notices preparation
+Sentinel derivatives: include modified-data attribution with acquisition years; preserve https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+NISAR: retain product IDs and NASA/ASF citation guidance https://nisar-docs.asf.alaska.edu/data-use-citation-guidance/
+Copernicus GLO-30/WBM: preserve original provider terms and adapted-product copyright notice from https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM ; elevation lineage still unresolved.
+JRC Global Surface Water: credit EC JRC/Google; cite Pekel et al., Nature 540,418-422(2016), doi:10.1038/nature20584; confirm v1.5-specific notice.
+This preparation file is not a blanket replacement license.

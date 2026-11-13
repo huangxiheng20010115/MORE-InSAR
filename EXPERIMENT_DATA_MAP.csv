@@ -1,0 +1,6 @@
+asset,count,meaning,eligibility
+canonical scenes,1000,512-square base scenes; original split,source isolation requires review
+access observations,96,L4 paired SLC; procedural renderer,numerical checks; no inherited matched-coherence gate
+recovery observations,1100,22 scenes;44 conditions;5 models;5 realizations; covariance replay,35 qualified conditions;875 observations for strict comparisons
+method first-realization subset,175,35 conditions x5 mechanisms,not all five realizations
+paper real windows,7,previously observed registered SLC windows,diagnostics; no independent phase truth
