@@ -22,11 +22,14 @@
     {
       "file": "MORE-InSAR_Evaluation.zip",
       "bytes": 27267448,
-      "url": "https://github.com/huangxiheng20010115/MORE-InSAR/raw/main/MORE-InSAR_Evaluation.zip"
+      "url": "https://github.com/huangxiheng20010115/MORE-InSAR/raw/main/MORE-InSAR_Evaluation.zip",
+      "zenodo_url": "https://zenodo.org/records/25620752/files/MORE-InSAR_Evaluation.zip?download=1",
+      "md5": "c08d5dd2f0f189dddaf809b1b34a89e8"
     }
   ],
   "records": {
     "scenes": "10.5281/zenodo.24190813",
-    "recovery": "10.5281/zenodo.24249148"
+    "recovery": "10.5281/zenodo.24249148",
+    "evaluation": "10.5281/zenodo.25620752"
   }
 }

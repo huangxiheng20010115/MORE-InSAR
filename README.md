@@ -4,7 +4,9 @@ MORE-InSAR pairs complex radar observations with phase references to evaluate ph
 
 ## Reproduce the paper's comparisons
 
-[Download MORE-InSAR_Evaluation.zip](https://github.com/huangxiheng20010115/MORE-InSAR/raw/main/MORE-InSAR_Evaluation.zip) (27.3 MB). This standalone archive reproduces Tables V and VI and Figures 8 and 9 from saved scores. The default run does not require the full scene collection, a GPU or access to the original server.
+[Download MORE-InSAR_Evaluation.zip](https://github.com/huangxiheng20010115/MORE-InSAR/raw/main/MORE-InSAR_Evaluation.zip) (27.3 MB) · [Zenodo archive and citation: 10.5281/zenodo.25620752](https://doi.org/10.5281/zenodo.25620752)
+
+This standalone archive reproduces Tables V and VI and Figures 8 and 9 from saved scores. The default run does not require the full scene collection, a GPU or access to the original server.
 
 Extract the ZIP, then run the following in a Python 3.12 environment:
 
@@ -44,4 +46,4 @@ Simulation arrays use `[look, row, column]`; real arrays use `[row, column]`. Th
 
 ## Attribution
 
-Cite the Zenodo records for the data and generator you use. See [downloads.json](downloads.json) for the file list. Original data contributions use [CC BY 4.0](LICENSE-DATA.txt) and original project code uses the [MIT license](LICENSE-CODE.txt). Third-party data, software and weights retain their own terms. See [source notices](THIRD_PARTY_NOTICES.txt) and the [licensing policy](LICENSING_POLICY.txt).
+Cite the Zenodo records for the data, generator and evaluation records you use. See [downloads.json](downloads.json) for the file list. Original data contributions use [CC BY 4.0](LICENSE-DATA.txt) and original project code uses the [MIT license](LICENSE-CODE.txt). Third-party data, software and weights retain their own terms. See [source notices](THIRD_PARTY_NOTICES.txt) and the [licensing policy](LICENSING_POLICY.txt).
