@@ -1,23 +1,32 @@
 {
-  "status": "not_uploaded",
+  "status": "available",
   "files": [
     {
       "file": "MORE-InSAR-v1-core.tar.zst",
       "bytes": 17082216947,
       "sha256": "fa3752896fba65171c35249b1cd7aa242fa65a7f87b80f5b2245b43ce1ed701d",
-      "url": null
+      "url": "https://zenodo.org/records/24190813/files/MORE-InSAR-v1-core.tar.zst?download=1"
     },
     {
       "file": "MORE-InSAR-v1-observations-and-evidence.tar.zst",
       "bytes": 2981129639,
       "sha256": "e6fd6d9921d3e88c92b7e1b0327254866992d7114da731429fb37a062c3b309f",
-      "url": null
+      "url": "https://zenodo.org/records/24190813/files/MORE-InSAR-v1-observations-and-evidence.tar.zst?download=1"
     },
     {
       "file": "MORE-InSAR-v1-quickstart.tar.zst",
       "bytes": 52879117,
       "sha256": "5e7ccf73e51a6167de8dc97d0e3346f995e40bd3b7d66529605f8cb4a71affef",
-      "url": null
+      "url": "https://zenodo.org/records/24190813/files/MORE-InSAR-v1-quickstart.tar.zst?download=1"
+    },
+    {
+      "file": "MORE-InSAR_Evaluation.zip",
+      "bytes": 27267448,
+      "url": "https://github.com/huangxiheng20010115/MORE-InSAR/raw/main/MORE-InSAR_Evaluation.zip"
     }
-  ]
+  ],
+  "records": {
+    "scenes": "10.5281/zenodo.24190813",
+    "recovery": "10.5281/zenodo.24249148"
+  }
 }

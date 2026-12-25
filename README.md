@@ -1,23 +1,36 @@
 # MORE-InSAR
 
-A mechanism-controlled benchmark for interferometric phase restoration, integer-cycle recovery and ground-phase fidelity.
+MORE-InSAR pairs complex radar observations with phase references to evaluate phase restoration, unwrapping and their combination.
 
-**Release preparation:** data archives exist and have been integrity-checked; public download URLs and a DOI have not yet been issued. DEM source lineage and inherited-code rights are under review.
+## Reproduce the paper's comparisons
 
-## Data components
+[Download MORE-InSAR_Evaluation.zip](https://github.com/huangxiheng20010115/MORE-InSAR/raw/main/MORE-InSAR_Evaluation.zip) (27.3 MB). This standalone archive reproduces Tables V and VI and Figures 8 and 9 from saved scores. The default run does not require the full scene collection, a GPU or access to the original server.
 
-| Component | Contents | Role |
-|---|---|---|
-| Canonical core | 1,000 scenes, 512×512 | Terrain/radiometry inputs; original splits retained |
-| Access observations | 96 simulated master/slave SLC pairs, four looks each | Reading and development examples, not the paper evaluation cohort |
-| Recovery reproduction | 1,100 observations across 22 scenes and 44 conditions | Frozen paper renderer and reference reproduction; 35 qualified conditions / 875 observations |
-| Real observations | Seven previously observed registered windows | Real-data diagnostics without independent phase ground truth |
+Extract the ZIP, then run the following in a Python 3.12 environment:
 
-Simulation uses real-source terrain and radiometry; simulated observations are not measured radar observations. Wishart is a statistical control. Nominal coherence is distinct from measured coherence and comparison qualification.
+```sh
+cd MORE-InSAR_Evaluation
+python -m pip install -r requirements.txt
+python reproduce.py
+```
+
+See `results/table_V.csv`, `results/table_VI.csv`, `fig8/Figure8.pdf` and `fig9/Figure9.pdf`. The archive's README maps additional analyses to the paper, including the geographic split, semi-simulated experiments and the equal-range geometry study.
+
+- **Restoration and SNAPHU:** 875 matched observations × 7 inputs (Raw and six filters, including Noise2Fringe) give 6,125 outputs.
+- **Five unwrapping methods:** 175 of those observations share the first realization. This subset is not an additional set of independent scenes.
+
+## Data and generation tools
+
+| Archive | Contents |
+|---|---|
+| [Scene collection · Zenodo](https://doi.org/10.5281/zenodo.24190813) | 1,000 base scenes, 96 four-look examples and seven measured windows |
+| [Recovery generator · Zenodo](https://doi.org/10.5281/zenodo.24249148) | 22 scenes, 1,100 observation recipes, reference configurations, replay tools and the earlier results for Raw and five filters |
+
+The 96 examples illustrate the data interface. Use the recovery generator for the paper's 44 scene–target conditions, of which 35 passed the coherence criterion. Measured windows support diagnostics without independent phase truth. Simulation uses real-source terrain and radiometry. Wishart is a statistical control.
 
 ## Read a sample
 
-Install `requirements-reader.txt`. Extract the core and observations archives into the same directory when they become available.
+Install `requirements-reader.txt`. Extract the core and observations archives into the same directory.
 
 ```python
 import sys
@@ -29,18 +42,6 @@ products = aggregate(arrays["master"], arrays["slave"])
 
 Simulation arrays use `[look, row, column]`; real arrays use `[row, column]`. The interferometric convention is master times conjugate(slave). Reference validity and observation validity are distinct.
 
-## Generation and evaluation
+## Attribution
 
-The complete generation, validation and evaluation tools are included in the versioned data package. The recovery supplement provides a separate frozen renderer and references for the paper cohort. Do not substitute the 96 access observations for that cohort. See `EXPERIMENT_DATA_MAP.csv`.
-
-## Downloads and reproducibility
-
-`downloads.json` lists verified filenames, sizes and hashes. URLs remain null until real uploads are verified. No DOI is claimed yet. After download compare SHA256 before extraction. Recent six-method result completion is not certified by covariance replay checks.
-
-## Licensing
-
-Original contributions use CC BY 4.0 (data) and MIT (code). Third-party assets retain upstream terms. Read `LICENSING_POLICY.txt`, `LICENSE-DATA.txt`, `LICENSE-CODE.txt`, and `THIRD_PARTY_NOTICES.txt`. The source inventory is not proof of authorship. Unverified inherited content is excluded from the original-contribution grant.
-
-## Citation
-
-The dataset citation, author list and version DOI will be added after metadata confirmation and Zenodo publication. Please do not cite a fabricated identifier.
+Cite the Zenodo records for the data and generator you use. See [downloads.json](downloads.json) for the file list. Original data contributions use [CC BY 4.0](LICENSE-DATA.txt) and original project code uses the [MIT license](LICENSE-CODE.txt). Third-party data, software and weights retain their own terms. See [source notices](THIRD_PARTY_NOTICES.txt) and the [licensing policy](LICENSING_POLICY.txt).

@@ -2,4 +2,4 @@ MORE-InSAR licensing policy
 Approved by project owner on 2026-11-13: original data contributions CC BY 4.0; original code contributions MIT.
 The licenses apply only to rights controlled by the MORE-InSAR contributors. Third-party data, external software, imported model implementations and weights retain their upstream terms. Dependencies are not relicensed by imports or adapters.
 File-level authorship review remains incomplete; code_rights_inventory.json is an inventory, not an ownership certificate. Unverified inherited content is excluded from the grant until its provenance is resolved.
-Public-release upload remains pending DEM lineage and publication metadata. Existing frozen archives are unchanged; these notices belong to the next export.
+See https://doi.org/10.5281/zenodo.24190813 for the scene collection and its attribution records.

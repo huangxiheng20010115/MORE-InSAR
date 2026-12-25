@@ -1,6 +1,10 @@
-MORE-InSAR third-party notices preparation
-Sentinel derivatives: include modified-data attribution with acquisition years; preserve https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
-NISAR: retain product IDs and NASA/ASF citation guidance https://nisar-docs.asf.alaska.edu/data-use-citation-guidance/
-Copernicus GLO-30/WBM: preserve original provider terms and adapted-product copyright notice from https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM ; elevation lineage still unresolved.
-JRC Global Surface Water: credit EC JRC/Google; cite Pekel et al., Nature 540,418-422(2016), doi:10.1038/nature20584; confirm v1.5-specific notice.
-This preparation file is not a blanket replacement license.
+MORE-InSAR source and license notices (2026-11-14)
+Original data contributions: CC BY 4.0. Original project code: MIT, copyright 2026 MORE-InSAR contributors. These grants exclude third-party rights. Owner identifies project code as substantially original; targeted inspection is not exhaustive similarity certification.
+DEM: Copernicus GLO-30. Stage, mosaic and radiometric-support scripts trace the pipeline from public GLO-30 tiles through EGM2008-to-WGS84 ellipsoidal-height conversion and bilinear grid resampling. Four preserved regional manifests identify public 2021 tiles. Complete tile-level lineage for older regions has not been recovered; do not infer a verified release year for every scene.
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved
+Source terms: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+DEM citation: https://doi.org/10.5270/ESA-c5d3d65
+Radar: Contains modified Copernicus Sentinel data (2025). Preserve source product identifiers and acquisition dates. https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+NISAR: NASA/ISRO NISAR data, accessed via ASF; preserve source granule identifiers and dates. Citation guidance: https://nisar-docs.asf.alaska.edu/data-use-citation-guidance/
+Water occurrence: EC JRC/Google Global Surface Water; Pekel et al., Nature 540, 418–422 (2016), doi:10.1038/nature20584. Metadata records occurrence v1.5 and source filenames. Copernicus WBM attribution follows the DEM notice above.
+External software/model weights (including SNAPHU and dynamically loaded neural models) retain their own licenses; the MIT grant covers project adapters, not external implementations or weights. NumPy, SciPy, PyTorch and other dependencies must be installed under their upstream licenses.
