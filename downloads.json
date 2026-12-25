@@ -20,6 +20,12 @@
       "url": "https://zenodo.org/records/24190813/files/MORE-InSAR-v1-quickstart.tar.zst?download=1"
     },
     {
+      "file": "MORE-InSAR-recovery-reproduction.tar.zst",
+      "bytes": 890148590,
+      "sha256": "a764fbebc1a1dba7866c6b8f367f43e327c35150ef556dfb7c41a851b62836af",
+      "url": "https://zenodo.org/records/24249148/files/MORE-InSAR-recovery-reproduction.tar.zst?download=1"
+    },
+    {
       "file": "MORE-InSAR_Evaluation.zip",
       "bytes": 27267448,
       "url": "https://github.com/huangxiheng20010115/MORE-InSAR/raw/main/MORE-InSAR_Evaluation.zip",

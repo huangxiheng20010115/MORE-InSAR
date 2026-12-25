@@ -1,6 +1,9 @@
 asset,count,meaning,eligibility
-canonical scenes,1000,512-square base scenes; original split,source isolation requires review
-access observations,96,L4 paired SLC; procedural renderer,numerical checks; no inherited matched-coherence gate
-recovery observations,1100,22 scenes;44 conditions;5 models;5 realizations; covariance replay,35 qualified conditions;875 observations for strict comparisons
-method first-realization subset,175,35 conditions x5 mechanisms,not all five realizations
-paper real windows,7,previously observed registered SLC windows,diagnostics; no independent phase truth
+Base scenes,1000,512 x 512 scenes from 16 geographic source groups,For new methods use geography/scene_roles.csv per S2-B
+Measured observations,7,Sentinel-1 windows in six regions,Spatial consistency diagnostics without independent phase truth
+Semi-simulated pairs,12,6 local and 6 external terrain-phase injections,Known increments on Chuanxi and Lhasa backgrounds
+Complete simulation set,1100,22 scenes in 11 groups; 44 scene-target conditions; 5 models; 5 draws,All recipes including nine unmatched conditions
+Main evaluation set,875,18 scenes in 10 groups; 35 matched conditions; Raw and six filters with SNAPHU,Select passed=True in review/evaluation_manifest.csv
+Paired solver subset,175,Realization 91000; five solvers on seven phase inputs,Select nested=True in review/evaluation_manifest.csv
+Noise-free control,18,Wrapped surface phase maps,Three conventional solvers and WaveUNet
+Interface examples,96,Four-look pairs from a different generator,Interface checks only per S2-A and S2-B

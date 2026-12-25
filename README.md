@@ -1,6 +1,44 @@
-# MORE-InSAR
+# MORE-InSAR: A Mechanism-Controlled Multi-Observable Benchmark for Phase Restoration and Unwrapping
 
-MORE-InSAR pairs complex radar observations with phase references to evaluate phase restoration, unwrapping and their combination.
+MORE-InSAR lets researchers evaluate interferometric phase restoration and unwrapping separately or as a processing chain. It combines controlled simulations, measured Sentinel-1 interferograms and semi-simulated pairs with known phase increments.
+
+## Choose a record (Supplement S2-A)
+
+| Goal | Download | What it provides |
+|---|---|---|
+| Develop a method | [Scene collection](https://doi.org/10.5281/zenodo.24190813) | 1,000 base scenes, seven measured windows and 96 examples for testing the data interface |
+| Generate the paper’s simulated observations | [Reproduction supplement](https://doi.org/10.5281/zenodo.24249148) | 22 scenes, 1,100 recipes, 44 reference configurations, per-look export and covariance replay. Earlier results cover Raw and five filters. |
+| Reproduce the paper’s tables and figures | [Evaluation archive](https://doi.org/10.5281/zenodo.25620752) | Scores for all seven phase inputs, including Noise2Fringe, five-solver comparisons, scene assignments, phase injections and the geometry study |
+
+## Dataset composition and experimental use (Table II)
+
+Each 512 × 512 base scene combines a Copernicus GLO-30 surface with two radar-derived power maps. The 16 source groups span six continents. NISAR L-band data supply intensities for 895 scenes and Sentinel-1 C-band data for 105.
+
+- **Measured observations:** seven Sentinel-1 windows in six regions support spatial phase consistency checks without independent phase truth. Shanghai and Guangdong share radar products with the simulation inputs.
+- **Semi-simulated pairs:** six local and six external terrain-phase injections use measured residual backgrounds from Chuanxi and Lhasa. The known quantity is the injected phase increment (Supplement S7).
+- **Simulations:** each observation contains four paired complex looks. The five models are a complex Gaussian statistical control (Wishart), thermal noise, spectral mismatch, temporal decorrelation and volume scattering.
+
+| Experiment | Observations | Comparison |
+|---|---|---|
+| [Complete simulation set](review/evaluation_manifest.csv) | 1,100 | 22 scenes (11 groups) × two target coherences (0.5, 0.7) × five models × five realizations |
+| [Main evaluation set](inputs/qualification.csv) | 875 | 35 of 44 scene–target conditions passed coherence matching, covering 18 scenes in ten groups. Raw and six filters with SNAPHU yield 6,125 outputs. |
+| Paired solver subset | 175 | Realization 91000 of the matched set. Each of five solvers processes the same 1,225 phase maps across seven inputs. |
+| Noise-free control | 18 wrapped surface phase maps | Three conventional solvers and WaveUNet |
+
+Use `passed` and `nested` in the observation manifest for the main and paired solver subsets, respectively. Keep the nine unmatched conditions in the full set. The 5,250 paired comparisons underlying Fig. 9 compare six filters against Raw; the earlier supplement's 5,250 outputs instead count Raw and five filters.
+
+## Training a new method (Supplement S2-B)
+
+Use the **role** column of [scene_roles.csv](geography/scene_roles.csv), not the historical `legacy` labels. The paper proposes this split for future development. None of the methods evaluated in the paper was trained on this split.
+
+| Role | Scenes | Use |
+|---|---:|---|
+| train | 283 | Fit on East African Rift, Sahara and Patagonia icefield scenes. |
+| validation | 62 | Select checkpoints, hyperparameters and thresholds on Iceland. |
+| evaluation | 22 | Evaluate frozen methods on two scenes per source group. |
+| reserve | 633 | Exclude 598 additional windows in evaluation groups and 35 Guangdong windows sharing measured products from fitting and selection. |
+
+All models, targets and draws inherit the role of the parent scene. The [96 interface examples](geography/example_roles.csv) use a different generator and are excluded from training and scoring. For the benchmark inputs, follow the [replay instructions](https://zenodo.org/records/24249148/files/REPRODUCTION_QUICKSTART.txt?download=1): use `export_looks.py` for paired complex arrays or `replay.py` for covariance products.
 
 ## Reproduce the paper's comparisons
 
@@ -18,19 +56,7 @@ python reproduce.py
 
 See `results/table_V.csv`, `results/table_VI.csv`, `fig8/Figure8.pdf` and `fig9/Figure9.pdf`. The archive's README maps additional analyses to the paper, including the geographic split, semi-simulated experiments and the equal-range geometry study.
 
-- **Restoration and SNAPHU:** 875 matched observations × 7 inputs (Raw and six filters, including Noise2Fringe) give 6,125 outputs.
-- **Five unwrapping methods:** 175 of those observations share the first realization. This subset is not an additional set of independent scenes.
-
-## Data and generation tools
-
-| Archive | Contents |
-|---|---|
-| [Scene collection · Zenodo](https://doi.org/10.5281/zenodo.24190813) | 1,000 base scenes, 96 four-look examples and seven measured windows |
-| [Recovery generator · Zenodo](https://doi.org/10.5281/zenodo.24249148) | 22 scenes, 1,100 observation recipes, reference configurations, replay tools and the earlier results for Raw and five filters |
-
-The 96 examples illustrate the data interface. Use the recovery generator for the paper's 44 scene–target conditions, of which 35 passed the coherence criterion. Measured windows support diagnostics without independent phase truth. Simulation uses real-source terrain and radiometry. Wishart is a statistical control.
-
-## Read a sample
+## Read a sample from the scene collection
 
 Install `requirements-reader.txt`. Extract the core and observations archives into the same directory.
 

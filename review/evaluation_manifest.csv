@@ -1,0 +1,1101 @@
+scene,target,mechanism,realization,measured_coherence,region,passed,role,nested
+canonical_00024,0.5,spatial,91000,0.4994309493201179,Australian interior,True,evaluation,True
+canonical_00024,0.5,spatial,91001,0.5002301695264122,Australian interior,True,evaluation,False
+canonical_00024,0.5,spatial,91002,0.4999085885906394,Australian interior,True,evaluation,False
+canonical_00024,0.5,spatial,91003,0.4992539676917966,Australian interior,True,evaluation,False
+canonical_00024,0.5,spatial,91004,0.5000933037483402,Australian interior,True,evaluation,False
+canonical_00024,0.5,temporal,91000,0.5018720651381591,Australian interior,True,evaluation,True
+canonical_00024,0.5,temporal,91001,0.5007635441865188,Australian interior,True,evaluation,False
+canonical_00024,0.5,temporal,91002,0.4992875680546068,Australian interior,True,evaluation,False
+canonical_00024,0.5,temporal,91003,0.5001541325860701,Australian interior,True,evaluation,False
+canonical_00024,0.5,temporal,91004,0.4992489831296841,Australian interior,True,evaluation,False
+canonical_00024,0.5,thermal,91000,0.5002653614666119,Australian interior,True,evaluation,True
+canonical_00024,0.5,thermal,91001,0.4997112918463776,Australian interior,True,evaluation,False
+canonical_00024,0.5,thermal,91002,0.500033181377968,Australian interior,True,evaluation,False
+canonical_00024,0.5,thermal,91003,0.5001672977851457,Australian interior,True,evaluation,False
+canonical_00024,0.5,thermal,91004,0.5003188914394692,Australian interior,True,evaluation,False
+canonical_00024,0.5,volume,91000,0.5007853599319457,Australian interior,True,evaluation,True
+canonical_00024,0.5,volume,91001,0.499126795437148,Australian interior,True,evaluation,False
+canonical_00024,0.5,volume,91002,0.5000711733444922,Australian interior,True,evaluation,False
+canonical_00024,0.5,volume,91003,0.5007291400647533,Australian interior,True,evaluation,False
+canonical_00024,0.5,volume,91004,0.5000905761331514,Australian interior,True,evaluation,False
+canonical_00024,0.5,wishart,91000,0.50051210427356,Australian interior,True,evaluation,True
+canonical_00024,0.5,wishart,91001,0.5004784867653661,Australian interior,True,evaluation,False
+canonical_00024,0.5,wishart,91002,0.4987241605515302,Australian interior,True,evaluation,False
+canonical_00024,0.5,wishart,91003,0.5006596433001743,Australian interior,True,evaluation,False
+canonical_00024,0.5,wishart,91004,0.499183636679565,Australian interior,True,evaluation,False
+canonical_00024,0.7,spatial,91000,0.6994070551617642,Australian interior,True,evaluation,True
+canonical_00024,0.7,spatial,91001,0.6994133737584,Australian interior,True,evaluation,False
+canonical_00024,0.7,spatial,91002,0.6999911012060115,Australian interior,True,evaluation,False
+canonical_00024,0.7,spatial,91003,0.6991542709084299,Australian interior,True,evaluation,False
+canonical_00024,0.7,spatial,91004,0.7000414131786403,Australian interior,True,evaluation,False
+canonical_00024,0.7,temporal,91000,0.6981172827177552,Australian interior,True,evaluation,True
+canonical_00024,0.7,temporal,91001,0.7003280030976489,Australian interior,True,evaluation,False
+canonical_00024,0.7,temporal,91002,0.6994154401109971,Australian interior,True,evaluation,False
+canonical_00024,0.7,temporal,91003,0.6988648791276266,Australian interior,True,evaluation,False
+canonical_00024,0.7,temporal,91004,0.7006398825184034,Australian interior,True,evaluation,False
+canonical_00024,0.7,thermal,91000,0.7000988161314415,Australian interior,True,evaluation,True
+canonical_00024,0.7,thermal,91001,0.6999127198766392,Australian interior,True,evaluation,False
+canonical_00024,0.7,thermal,91002,0.7001792014313254,Australian interior,True,evaluation,False
+canonical_00024,0.7,thermal,91003,0.7001468343243055,Australian interior,True,evaluation,False
+canonical_00024,0.7,thermal,91004,0.7002677438343102,Australian interior,True,evaluation,False
+canonical_00024,0.7,volume,91000,0.6997395612976872,Australian interior,True,evaluation,True
+canonical_00024,0.7,volume,91001,0.7003357134912466,Australian interior,True,evaluation,False
+canonical_00024,0.7,volume,91002,0.6993305359596877,Australian interior,True,evaluation,False
+canonical_00024,0.7,volume,91003,0.7001217087323423,Australian interior,True,evaluation,False
+canonical_00024,0.7,volume,91004,0.6995027316301139,Australian interior,True,evaluation,False
+canonical_00024,0.7,wishart,91000,0.7004995896924883,Australian interior,True,evaluation,True
+canonical_00024,0.7,wishart,91001,0.6998696440265826,Australian interior,True,evaluation,False
+canonical_00024,0.7,wishart,91002,0.6997701069560268,Australian interior,True,evaluation,False
+canonical_00024,0.7,wishart,91003,0.7006691517605713,Australian interior,True,evaluation,False
+canonical_00024,0.7,wishart,91004,0.7001331692957893,Australian interior,True,evaluation,False
+canonical_00104,0.5,spatial,91000,0.5004643466520171,Mississippi Delta,True,evaluation,True
+canonical_00104,0.5,spatial,91001,0.4999690263271906,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,spatial,91002,0.501154842507102,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,spatial,91003,0.5017551682396519,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,spatial,91004,0.5007756664995147,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,temporal,91000,0.4982214940604425,Mississippi Delta,True,evaluation,True
+canonical_00104,0.5,temporal,91001,0.4992358783535408,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,temporal,91002,0.4975754016959167,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,temporal,91003,0.5009588093623579,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,temporal,91004,0.500041558979024,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,thermal,91000,0.4993205925668522,Mississippi Delta,True,evaluation,True
+canonical_00104,0.5,thermal,91001,0.4985450784498886,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,thermal,91002,0.4993475889298958,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,thermal,91003,0.4986938856780382,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,thermal,91004,0.4985250935562981,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,volume,91000,0.5010197026613182,Mississippi Delta,True,evaluation,True
+canonical_00104,0.5,volume,91001,0.5004891223576987,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,volume,91002,0.4997924045286924,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,volume,91003,0.4990590236105857,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,volume,91004,0.5003433836259705,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,wishart,91000,0.4999641938877871,Mississippi Delta,True,evaluation,True
+canonical_00104,0.5,wishart,91001,0.4995657683187476,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,wishart,91002,0.499514380605758,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,wishart,91003,0.5001948519425231,Mississippi Delta,True,evaluation,False
+canonical_00104,0.5,wishart,91004,0.4988583897345027,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,spatial,91000,0.6991767596838139,Mississippi Delta,True,evaluation,True
+canonical_00104,0.7,spatial,91001,0.6985935219500945,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,spatial,91002,0.6993070714197215,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,spatial,91003,0.6999980796178054,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,spatial,91004,0.6991736782350578,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,temporal,91000,0.7010709447093778,Mississippi Delta,True,evaluation,True
+canonical_00104,0.7,temporal,91001,0.7011674395557235,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,temporal,91002,0.6980096412967424,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,temporal,91003,0.7010483419996542,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,temporal,91004,0.6978313635400062,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,thermal,91000,0.6999288582151246,Mississippi Delta,True,evaluation,True
+canonical_00104,0.7,thermal,91001,0.6995530161535993,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,thermal,91002,0.6998852823198235,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,thermal,91003,0.6996244322762656,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,thermal,91004,0.6993731327136664,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,volume,91000,0.7001014755299126,Mississippi Delta,True,evaluation,True
+canonical_00104,0.7,volume,91001,0.6995462444820487,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,volume,91002,0.6996823877734242,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,volume,91003,0.6992365727957203,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,volume,91004,0.6997239279455079,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,wishart,91000,0.7003235115492257,Mississippi Delta,True,evaluation,True
+canonical_00104,0.7,wishart,91001,0.7001605256036403,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,wishart,91002,0.7004049158029116,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,wishart,91003,0.6998511492396177,Mississippi Delta,True,evaluation,False
+canonical_00104,0.7,wishart,91004,0.7003907250981928,Mississippi Delta,True,evaluation,False
+canonical_00150,0.5,spatial,91000,0.5029150035803674,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,spatial,91001,0.5029668222814843,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,spatial,91002,0.5026457907937544,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,spatial,91003,0.5023991856176692,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,spatial,91004,0.5037568342573959,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,temporal,91000,0.495061964667696,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,temporal,91001,0.5005083431612916,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,temporal,91002,0.5052063493848864,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,temporal,91003,0.4981295835093907,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,temporal,91004,0.5098786174915584,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,thermal,91000,0.4987942390754502,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,thermal,91001,0.5003900279771052,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,thermal,91002,0.4999583326896257,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,thermal,91003,0.5012422641502018,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,thermal,91004,0.5011923739883472,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,volume,91000,0.4958576357810532,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,volume,91001,0.4995188322628143,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,volume,91002,0.4979028725409423,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,volume,91003,0.5008717334874133,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,volume,91004,0.4939111548465563,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,wishart,91000,0.5054177100159086,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,wishart,91001,0.5085952915804139,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,wishart,91002,0.4977087742801726,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,wishart,91003,0.4990041751976226,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.5,wishart,91004,0.488606684745926,Shanghai,False,outside_strict_comparison,False
+canonical_00150,0.7,spatial,91000,0.7006409613022868,Shanghai,True,evaluation,True
+canonical_00150,0.7,spatial,91001,0.7037822700180023,Shanghai,True,evaluation,False
+canonical_00150,0.7,spatial,91002,0.7024307154745811,Shanghai,True,evaluation,False
+canonical_00150,0.7,spatial,91003,0.7026792355005116,Shanghai,True,evaluation,False
+canonical_00150,0.7,spatial,91004,0.7038689758391983,Shanghai,True,evaluation,False
+canonical_00150,0.7,temporal,91000,0.7042791497532257,Shanghai,True,evaluation,True
+canonical_00150,0.7,temporal,91001,0.6995196420275742,Shanghai,True,evaluation,False
+canonical_00150,0.7,temporal,91002,0.7026069754026762,Shanghai,True,evaluation,False
+canonical_00150,0.7,temporal,91003,0.7038231417611244,Shanghai,True,evaluation,False
+canonical_00150,0.7,temporal,91004,0.6920359876882561,Shanghai,True,evaluation,False
+canonical_00150,0.7,thermal,91000,0.6990795282262625,Shanghai,True,evaluation,True
+canonical_00150,0.7,thermal,91001,0.7000509111003389,Shanghai,True,evaluation,False
+canonical_00150,0.7,thermal,91002,0.7003114102103248,Shanghai,True,evaluation,False
+canonical_00150,0.7,thermal,91003,0.7011665383056099,Shanghai,True,evaluation,False
+canonical_00150,0.7,thermal,91004,0.7008710728632253,Shanghai,True,evaluation,False
+canonical_00150,0.7,volume,91000,0.6988117778482856,Shanghai,True,evaluation,True
+canonical_00150,0.7,volume,91001,0.6971745038975831,Shanghai,True,evaluation,False
+canonical_00150,0.7,volume,91002,0.7019883154028254,Shanghai,True,evaluation,False
+canonical_00150,0.7,volume,91003,0.6989953083517877,Shanghai,True,evaluation,False
+canonical_00150,0.7,volume,91004,0.700233869827471,Shanghai,True,evaluation,False
+canonical_00150,0.7,wishart,91000,0.7048218548090621,Shanghai,True,evaluation,True
+canonical_00150,0.7,wishart,91001,0.6981465057433649,Shanghai,True,evaluation,False
+canonical_00150,0.7,wishart,91002,0.703228535104512,Shanghai,True,evaluation,False
+canonical_00150,0.7,wishart,91003,0.7023827365731135,Shanghai,True,evaluation,False
+canonical_00150,0.7,wishart,91004,0.6972570963482722,Shanghai,True,evaluation,False
+canonical_00191,0.5,spatial,91000,0.4999180411718589,Australian interior,True,evaluation,True
+canonical_00191,0.5,spatial,91001,0.4994719520559843,Australian interior,True,evaluation,False
+canonical_00191,0.5,spatial,91002,0.4997543114420635,Australian interior,True,evaluation,False
+canonical_00191,0.5,spatial,91003,0.5003210390033698,Australian interior,True,evaluation,False
+canonical_00191,0.5,spatial,91004,0.4998056829370145,Australian interior,True,evaluation,False
+canonical_00191,0.5,temporal,91000,0.4976798380152962,Australian interior,True,evaluation,True
+canonical_00191,0.5,temporal,91001,0.4992196829234171,Australian interior,True,evaluation,False
+canonical_00191,0.5,temporal,91002,0.499850438211988,Australian interior,True,evaluation,False
+canonical_00191,0.5,temporal,91003,0.4985824403753067,Australian interior,True,evaluation,False
+canonical_00191,0.5,temporal,91004,0.4972624642239318,Australian interior,True,evaluation,False
+canonical_00191,0.5,thermal,91000,0.5000836560052857,Australian interior,True,evaluation,True
+canonical_00191,0.5,thermal,91001,0.5002218857533293,Australian interior,True,evaluation,False
+canonical_00191,0.5,thermal,91002,0.4997540944074022,Australian interior,True,evaluation,False
+canonical_00191,0.5,thermal,91003,0.4999259284463567,Australian interior,True,evaluation,False
+canonical_00191,0.5,thermal,91004,0.5004391175850642,Australian interior,True,evaluation,False
+canonical_00191,0.5,volume,91000,0.5000774255979685,Australian interior,True,evaluation,True
+canonical_00191,0.5,volume,91001,0.5005338180147567,Australian interior,True,evaluation,False
+canonical_00191,0.5,volume,91002,0.5000396331104836,Australian interior,True,evaluation,False
+canonical_00191,0.5,volume,91003,0.4995681006164078,Australian interior,True,evaluation,False
+canonical_00191,0.5,volume,91004,0.5001004744656397,Australian interior,True,evaluation,False
+canonical_00191,0.5,wishart,91000,0.5000693862111082,Australian interior,True,evaluation,True
+canonical_00191,0.5,wishart,91001,0.4998005342683342,Australian interior,True,evaluation,False
+canonical_00191,0.5,wishart,91002,0.4990896232013617,Australian interior,True,evaluation,False
+canonical_00191,0.5,wishart,91003,0.4995972211846466,Australian interior,True,evaluation,False
+canonical_00191,0.5,wishart,91004,0.5001534193816846,Australian interior,True,evaluation,False
+canonical_00191,0.7,spatial,91000,0.6995837172912673,Australian interior,True,evaluation,True
+canonical_00191,0.7,spatial,91001,0.699215011750721,Australian interior,True,evaluation,False
+canonical_00191,0.7,spatial,91002,0.6994691672327863,Australian interior,True,evaluation,False
+canonical_00191,0.7,spatial,91003,0.7003556061706097,Australian interior,True,evaluation,False
+canonical_00191,0.7,spatial,91004,0.699337295152639,Australian interior,True,evaluation,False
+canonical_00191,0.7,temporal,91000,0.7002821576188888,Australian interior,True,evaluation,True
+canonical_00191,0.7,temporal,91001,0.6974193729188619,Australian interior,True,evaluation,False
+canonical_00191,0.7,temporal,91002,0.7000474093490964,Australian interior,True,evaluation,False
+canonical_00191,0.7,temporal,91003,0.6998076138861035,Australian interior,True,evaluation,False
+canonical_00191,0.7,temporal,91004,0.6997313187472292,Australian interior,True,evaluation,False
+canonical_00191,0.7,thermal,91000,0.6999435330923625,Australian interior,True,evaluation,True
+canonical_00191,0.7,thermal,91001,0.699831839066571,Australian interior,True,evaluation,False
+canonical_00191,0.7,thermal,91002,0.6996530706126601,Australian interior,True,evaluation,False
+canonical_00191,0.7,thermal,91003,0.6996949111671318,Australian interior,True,evaluation,False
+canonical_00191,0.7,thermal,91004,0.7000869353391203,Australian interior,True,evaluation,False
+canonical_00191,0.7,volume,91000,0.7002193831035771,Australian interior,True,evaluation,True
+canonical_00191,0.7,volume,91001,0.699737264151009,Australian interior,True,evaluation,False
+canonical_00191,0.7,volume,91002,0.6995922997395472,Australian interior,True,evaluation,False
+canonical_00191,0.7,volume,91003,0.6999683968393491,Australian interior,True,evaluation,False
+canonical_00191,0.7,volume,91004,0.6996944481525512,Australian interior,True,evaluation,False
+canonical_00191,0.7,wishart,91000,0.6996638643838833,Australian interior,True,evaluation,True
+canonical_00191,0.7,wishart,91001,0.69987266790254,Australian interior,True,evaluation,False
+canonical_00191,0.7,wishart,91002,0.7004319593481818,Australian interior,True,evaluation,False
+canonical_00191,0.7,wishart,91003,0.6997309392355524,Australian interior,True,evaluation,False
+canonical_00191,0.7,wishart,91004,0.7005947683712241,Australian interior,True,evaluation,False
+canonical_00218,0.5,spatial,91000,0.5003928620052059,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,spatial,91001,0.502798002116594,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,spatial,91002,0.5020572790586116,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,spatial,91003,0.4983500673856553,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,spatial,91004,0.5020383960671398,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,temporal,91000,0.4985457589053977,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,temporal,91001,0.4916423148452348,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,temporal,91002,0.4894763189204331,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,temporal,91003,0.501183770945289,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,temporal,91004,0.5002733449897893,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,thermal,91000,0.5002163876076485,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,thermal,91001,0.499496262591283,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,thermal,91002,0.5000565780817632,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,thermal,91003,0.4992676323405208,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,thermal,91004,0.4993878283414142,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,volume,91000,0.5081800159628761,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,volume,91001,0.500357906035849,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,volume,91002,0.4965494381971993,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,volume,91003,0.504781395858526,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,volume,91004,0.5003138587076874,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,wishart,91000,0.4997224876431284,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,wishart,91001,0.499407030630216,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,wishart,91002,0.4964646773759076,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,wishart,91003,0.501603915751404,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.5,wishart,91004,0.501547416310425,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,spatial,91000,0.7011402163587345,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,spatial,91001,0.7019391886211939,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,spatial,91002,0.702086629297231,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,spatial,91003,0.7005413634635355,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,spatial,91004,0.7020242664198899,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,temporal,91000,0.7089232194797104,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,temporal,91001,0.7107495724670796,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,temporal,91002,0.6952506153460208,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,temporal,91003,0.7063989771069958,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,temporal,91004,0.7072960495062215,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,thermal,91000,0.7001553514787672,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,thermal,91001,0.6992850861711682,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,thermal,91002,0.7003502459411618,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,thermal,91003,0.6998021924863654,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,thermal,91004,0.6988762701813095,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,volume,91000,0.7048501527528942,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,volume,91001,0.6993481889115751,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,volume,91002,0.6979845359067564,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,volume,91003,0.7007759575618261,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,volume,91004,0.6977335442093967,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,wishart,91000,0.7019889814379885,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,wishart,91001,0.6971147249730785,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,wishart,91002,0.6941919280406894,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,wishart,91003,0.6988526541122615,California Central Valley,False,outside_strict_comparison,False
+canonical_00218,0.7,wishart,91004,0.7010786435151287,California Central Valley,False,outside_strict_comparison,False
+canonical_00286,0.5,spatial,91000,0.5002754568084825,Java,True,evaluation,True
+canonical_00286,0.5,spatial,91001,0.5007280491888844,Java,True,evaluation,False
+canonical_00286,0.5,spatial,91002,0.4996472857150637,Java,True,evaluation,False
+canonical_00286,0.5,spatial,91003,0.5012810970009647,Java,True,evaluation,False
+canonical_00286,0.5,spatial,91004,0.5013437390680571,Java,True,evaluation,False
+canonical_00286,0.5,temporal,91000,0.4997073311800101,Java,True,evaluation,True
+canonical_00286,0.5,temporal,91001,0.503233296131435,Java,True,evaluation,False
+canonical_00286,0.5,temporal,91002,0.5022137881054264,Java,True,evaluation,False
+canonical_00286,0.5,temporal,91003,0.496636080923095,Java,True,evaluation,False
+canonical_00286,0.5,temporal,91004,0.4996449957843981,Java,True,evaluation,False
+canonical_00286,0.5,thermal,91000,0.4993281495525143,Java,True,evaluation,True
+canonical_00286,0.5,thermal,91001,0.4999964240124869,Java,True,evaluation,False
+canonical_00286,0.5,thermal,91002,0.4998106514899086,Java,True,evaluation,False
+canonical_00286,0.5,thermal,91003,0.4992441779081327,Java,True,evaluation,False
+canonical_00286,0.5,thermal,91004,0.500015362574763,Java,True,evaluation,False
+canonical_00286,0.5,volume,91000,0.4989433149484606,Java,True,evaluation,True
+canonical_00286,0.5,volume,91001,0.4993470038977949,Java,True,evaluation,False
+canonical_00286,0.5,volume,91002,0.4980012328837835,Java,True,evaluation,False
+canonical_00286,0.5,volume,91003,0.4996624682919924,Java,True,evaluation,False
+canonical_00286,0.5,volume,91004,0.5004129995839591,Java,True,evaluation,False
+canonical_00286,0.5,wishart,91000,0.5011888503728964,Java,True,evaluation,True
+canonical_00286,0.5,wishart,91001,0.5011476007960537,Java,True,evaluation,False
+canonical_00286,0.5,wishart,91002,0.5004520888371836,Java,True,evaluation,False
+canonical_00286,0.5,wishart,91003,0.4981746641751779,Java,True,evaluation,False
+canonical_00286,0.5,wishart,91004,0.4983020245590441,Java,True,evaluation,False
+canonical_00286,0.7,spatial,91000,0.6999347426063057,Java,True,evaluation,True
+canonical_00286,0.7,spatial,91001,0.7005551628158243,Java,True,evaluation,False
+canonical_00286,0.7,spatial,91002,0.6997467434398247,Java,True,evaluation,False
+canonical_00286,0.7,spatial,91003,0.7004493897219548,Java,True,evaluation,False
+canonical_00286,0.7,spatial,91004,0.700371525824426,Java,True,evaluation,False
+canonical_00286,0.7,temporal,91000,0.7017695917042049,Java,True,evaluation,True
+canonical_00286,0.7,temporal,91001,0.7022977834788048,Java,True,evaluation,False
+canonical_00286,0.7,temporal,91002,0.7031940550049963,Java,True,evaluation,False
+canonical_00286,0.7,temporal,91003,0.7055222513126593,Java,True,evaluation,False
+canonical_00286,0.7,temporal,91004,0.7025474455091549,Java,True,evaluation,False
+canonical_00286,0.7,thermal,91000,0.6995077329601379,Java,True,evaluation,True
+canonical_00286,0.7,thermal,91001,0.7000066645301383,Java,True,evaluation,False
+canonical_00286,0.7,thermal,91002,0.6999143610869137,Java,True,evaluation,False
+canonical_00286,0.7,thermal,91003,0.6995437513609171,Java,True,evaluation,False
+canonical_00286,0.7,thermal,91004,0.7000249580948765,Java,True,evaluation,False
+canonical_00286,0.7,volume,91000,0.7003663288901566,Java,True,evaluation,True
+canonical_00286,0.7,volume,91001,0.7002374855667979,Java,True,evaluation,False
+canonical_00286,0.7,volume,91002,0.6986547734479198,Java,True,evaluation,False
+canonical_00286,0.7,volume,91003,0.6999300081784205,Java,True,evaluation,False
+canonical_00286,0.7,volume,91004,0.6998001502749404,Java,True,evaluation,False
+canonical_00286,0.7,wishart,91000,0.7007560331157314,Java,True,evaluation,True
+canonical_00286,0.7,wishart,91001,0.6991483083309152,Java,True,evaluation,False
+canonical_00286,0.7,wishart,91002,0.700182350121389,Java,True,evaluation,False
+canonical_00286,0.7,wishart,91003,0.7010042347721012,Java,True,evaluation,False
+canonical_00286,0.7,wishart,91004,0.6995125912120134,Java,True,evaluation,False
+canonical_00292,0.5,spatial,91000,0.4994970661424049,Mississippi Delta,True,evaluation,True
+canonical_00292,0.5,spatial,91001,0.5007185301672273,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,spatial,91002,0.4989064405892793,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,spatial,91003,0.4982637128589157,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,spatial,91004,0.4987783327534257,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,temporal,91000,0.4970805816559272,Mississippi Delta,True,evaluation,True
+canonical_00292,0.5,temporal,91001,0.4989238898833123,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,temporal,91002,0.4989681540007807,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,temporal,91003,0.4978264852332398,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,temporal,91004,0.5004845547543522,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,thermal,91000,0.5008074168208537,Mississippi Delta,True,evaluation,True
+canonical_00292,0.5,thermal,91001,0.4994614100230609,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,thermal,91002,0.5001029151247854,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,thermal,91003,0.499882964932995,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,thermal,91004,0.5010921458590653,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,volume,91000,0.4987798901601839,Mississippi Delta,True,evaluation,True
+canonical_00292,0.5,volume,91001,0.500293322914136,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,volume,91002,0.4975905758029943,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,volume,91003,0.4994653318380627,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,volume,91004,0.4980206574241922,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,wishart,91000,0.4994353349526004,Mississippi Delta,True,evaluation,True
+canonical_00292,0.5,wishart,91001,0.4995321946390157,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,wishart,91002,0.5003179498870637,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,wishart,91003,0.501043990341492,Mississippi Delta,True,evaluation,False
+canonical_00292,0.5,wishart,91004,0.5004375372843164,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,spatial,91000,0.6996643846028743,Mississippi Delta,True,evaluation,True
+canonical_00292,0.7,spatial,91001,0.6998901779922044,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,spatial,91002,0.6992294745702411,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,spatial,91003,0.6987398599593745,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,spatial,91004,0.6995312677002208,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,temporal,91000,0.6983394145451426,Mississippi Delta,True,evaluation,True
+canonical_00292,0.7,temporal,91001,0.6991763951130462,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,temporal,91002,0.6936052216232585,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,temporal,91003,0.6984217044627545,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,temporal,91004,0.6987502181333486,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,thermal,91000,0.7005276895428244,Mississippi Delta,True,evaluation,True
+canonical_00292,0.7,thermal,91001,0.699650963584885,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,thermal,91002,0.7000058768018226,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,thermal,91003,0.6998979213476559,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,thermal,91004,0.7007866007404236,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,volume,91000,0.7001008270013386,Mississippi Delta,True,evaluation,True
+canonical_00292,0.7,volume,91001,0.7001984411653301,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,volume,91002,0.6999297746925489,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,volume,91003,0.7002321735023157,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,volume,91004,0.6992859748809253,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,wishart,91000,0.701366391415122,Mississippi Delta,True,evaluation,True
+canonical_00292,0.7,wishart,91001,0.7007015200554885,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,wishart,91002,0.6994067861012171,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,wishart,91003,0.7000429700432231,Mississippi Delta,True,evaluation,False
+canonical_00292,0.7,wishart,91004,0.6993478397985826,Mississippi Delta,True,evaluation,False
+canonical_00419,0.5,spatial,91000,0.5000638706726591,California Central Valley,True,evaluation,True
+canonical_00419,0.5,spatial,91001,0.4977673530139069,California Central Valley,True,evaluation,False
+canonical_00419,0.5,spatial,91002,0.4987469358124283,California Central Valley,True,evaluation,False
+canonical_00419,0.5,spatial,91003,0.5009281164580451,California Central Valley,True,evaluation,False
+canonical_00419,0.5,spatial,91004,0.501671683844048,California Central Valley,True,evaluation,False
+canonical_00419,0.5,temporal,91000,0.5080342095732246,California Central Valley,True,evaluation,True
+canonical_00419,0.5,temporal,91001,0.4988671664785326,California Central Valley,True,evaluation,False
+canonical_00419,0.5,temporal,91002,0.4934836771864831,California Central Valley,True,evaluation,False
+canonical_00419,0.5,temporal,91003,0.5020059477246099,California Central Valley,True,evaluation,False
+canonical_00419,0.5,temporal,91004,0.4991516482872016,California Central Valley,True,evaluation,False
+canonical_00419,0.5,thermal,91000,0.5005005309550636,California Central Valley,True,evaluation,True
+canonical_00419,0.5,thermal,91001,0.4995864906525342,California Central Valley,True,evaluation,False
+canonical_00419,0.5,thermal,91002,0.4996275296401803,California Central Valley,True,evaluation,False
+canonical_00419,0.5,thermal,91003,0.5011298115903827,California Central Valley,True,evaluation,False
+canonical_00419,0.5,thermal,91004,0.5005221645029466,California Central Valley,True,evaluation,False
+canonical_00419,0.5,volume,91000,0.500819758985425,California Central Valley,True,evaluation,True
+canonical_00419,0.5,volume,91001,0.4973449741470749,California Central Valley,True,evaluation,False
+canonical_00419,0.5,volume,91002,0.5001782536332419,California Central Valley,True,evaluation,False
+canonical_00419,0.5,volume,91003,0.5001625167410028,California Central Valley,True,evaluation,False
+canonical_00419,0.5,volume,91004,0.4998101085360162,California Central Valley,True,evaluation,False
+canonical_00419,0.5,wishart,91000,0.4968951314638452,California Central Valley,True,evaluation,True
+canonical_00419,0.5,wishart,91001,0.4981050257630803,California Central Valley,True,evaluation,False
+canonical_00419,0.5,wishart,91002,0.495006571656956,California Central Valley,True,evaluation,False
+canonical_00419,0.5,wishart,91003,0.4940931798864871,California Central Valley,True,evaluation,False
+canonical_00419,0.5,wishart,91004,0.4958375891887042,California Central Valley,True,evaluation,False
+canonical_00419,0.7,spatial,91000,0.7010429546610731,California Central Valley,True,evaluation,True
+canonical_00419,0.7,spatial,91001,0.6992645630902672,California Central Valley,True,evaluation,False
+canonical_00419,0.7,spatial,91002,0.6993199891120131,California Central Valley,True,evaluation,False
+canonical_00419,0.7,spatial,91003,0.701463705275517,California Central Valley,True,evaluation,False
+canonical_00419,0.7,spatial,91004,0.7020562072142281,California Central Valley,True,evaluation,False
+canonical_00419,0.7,temporal,91000,0.6902387021897936,California Central Valley,True,evaluation,True
+canonical_00419,0.7,temporal,91001,0.6997587762670635,California Central Valley,True,evaluation,False
+canonical_00419,0.7,temporal,91002,0.7065262450810497,California Central Valley,True,evaluation,False
+canonical_00419,0.7,temporal,91003,0.7023524021300831,California Central Valley,True,evaluation,False
+canonical_00419,0.7,temporal,91004,0.6997900428875593,California Central Valley,True,evaluation,False
+canonical_00419,0.7,thermal,91000,0.7006867472975136,California Central Valley,True,evaluation,True
+canonical_00419,0.7,thermal,91001,0.699697667388337,California Central Valley,True,evaluation,False
+canonical_00419,0.7,thermal,91002,0.6991901717113201,California Central Valley,True,evaluation,False
+canonical_00419,0.7,thermal,91003,0.7010981150122622,California Central Valley,True,evaluation,False
+canonical_00419,0.7,thermal,91004,0.7003701017521501,California Central Valley,True,evaluation,False
+canonical_00419,0.7,volume,91000,0.7027103640291089,California Central Valley,True,evaluation,True
+canonical_00419,0.7,volume,91001,0.703141486832059,California Central Valley,True,evaluation,False
+canonical_00419,0.7,volume,91002,0.696212508854186,California Central Valley,True,evaluation,False
+canonical_00419,0.7,volume,91003,0.7024001970937389,California Central Valley,True,evaluation,False
+canonical_00419,0.7,volume,91004,0.7030559567579306,California Central Valley,True,evaluation,False
+canonical_00419,0.7,wishart,91000,0.7037940077063811,California Central Valley,True,evaluation,True
+canonical_00419,0.7,wishart,91001,0.7069485684279118,California Central Valley,True,evaluation,False
+canonical_00419,0.7,wishart,91002,0.6986953296591524,California Central Valley,True,evaluation,False
+canonical_00419,0.7,wishart,91003,0.6992772657378127,California Central Valley,True,evaluation,False
+canonical_00419,0.7,wishart,91004,0.702469127338905,California Central Valley,True,evaluation,False
+canonical_00489,0.5,spatial,91000,0.5011430658995188,Java,True,evaluation,True
+canonical_00489,0.5,spatial,91001,0.5002132962259044,Java,True,evaluation,False
+canonical_00489,0.5,spatial,91002,0.4995528812985361,Java,True,evaluation,False
+canonical_00489,0.5,spatial,91003,0.4998754539034545,Java,True,evaluation,False
+canonical_00489,0.5,spatial,91004,0.5000964750271103,Java,True,evaluation,False
+canonical_00489,0.5,temporal,91000,0.5014229893604548,Java,True,evaluation,True
+canonical_00489,0.5,temporal,91001,0.4956423860091512,Java,True,evaluation,False
+canonical_00489,0.5,temporal,91002,0.5018960091771223,Java,True,evaluation,False
+canonical_00489,0.5,temporal,91003,0.4983227793833733,Java,True,evaluation,False
+canonical_00489,0.5,temporal,91004,0.496948084547149,Java,True,evaluation,False
+canonical_00489,0.5,thermal,91000,0.499383678868728,Java,True,evaluation,True
+canonical_00489,0.5,thermal,91001,0.5001462048421399,Java,True,evaluation,False
+canonical_00489,0.5,thermal,91002,0.4997150084943388,Java,True,evaluation,False
+canonical_00489,0.5,thermal,91003,0.500104071845267,Java,True,evaluation,False
+canonical_00489,0.5,thermal,91004,0.5001630853831401,Java,True,evaluation,False
+canonical_00489,0.5,volume,91000,0.5021782533983079,Java,True,evaluation,True
+canonical_00489,0.5,volume,91001,0.5020131420912864,Java,True,evaluation,False
+canonical_00489,0.5,volume,91002,0.5023492610391833,Java,True,evaluation,False
+canonical_00489,0.5,volume,91003,0.4953305449112533,Java,True,evaluation,False
+canonical_00489,0.5,volume,91004,0.497695468503298,Java,True,evaluation,False
+canonical_00489,0.5,wishart,91000,0.5026564506716763,Java,True,evaluation,True
+canonical_00489,0.5,wishart,91001,0.4980204467018634,Java,True,evaluation,False
+canonical_00489,0.5,wishart,91002,0.4984823156404241,Java,True,evaluation,False
+canonical_00489,0.5,wishart,91003,0.5039379601085304,Java,True,evaluation,False
+canonical_00489,0.5,wishart,91004,0.4994698894051968,Java,True,evaluation,False
+canonical_00489,0.7,spatial,91000,0.7011920758276966,Java,True,evaluation,True
+canonical_00489,0.7,spatial,91001,0.7008729963614663,Java,True,evaluation,False
+canonical_00489,0.7,spatial,91002,0.6984931401555233,Java,True,evaluation,False
+canonical_00489,0.7,spatial,91003,0.6994864455161345,Java,True,evaluation,False
+canonical_00489,0.7,spatial,91004,0.7001247800740134,Java,True,evaluation,False
+canonical_00489,0.7,temporal,91000,0.6980834424549133,Java,True,evaluation,True
+canonical_00489,0.7,temporal,91001,0.696523062542937,Java,True,evaluation,False
+canonical_00489,0.7,temporal,91002,0.6957018332762168,Java,True,evaluation,False
+canonical_00489,0.7,temporal,91003,0.6933900295951861,Java,True,evaluation,False
+canonical_00489,0.7,temporal,91004,0.7040480313968133,Java,True,evaluation,False
+canonical_00489,0.7,thermal,91000,0.6997299634277144,Java,True,evaluation,True
+canonical_00489,0.7,thermal,91001,0.7001111441910299,Java,True,evaluation,False
+canonical_00489,0.7,thermal,91002,0.6998465945715444,Java,True,evaluation,False
+canonical_00489,0.7,thermal,91003,0.70011037466776,Java,True,evaluation,False
+canonical_00489,0.7,thermal,91004,0.7001617683901106,Java,True,evaluation,False
+canonical_00489,0.7,volume,91000,0.6997537887312686,Java,True,evaluation,True
+canonical_00489,0.7,volume,91001,0.7012228528448043,Java,True,evaluation,False
+canonical_00489,0.7,volume,91002,0.6956824609001467,Java,True,evaluation,False
+canonical_00489,0.7,volume,91003,0.699660976909568,Java,True,evaluation,False
+canonical_00489,0.7,volume,91004,0.6982571223802017,Java,True,evaluation,False
+canonical_00489,0.7,wishart,91000,0.701543900290123,Java,True,evaluation,True
+canonical_00489,0.7,wishart,91001,0.6996076894401019,Java,True,evaluation,False
+canonical_00489,0.7,wishart,91002,0.700858660345788,Java,True,evaluation,False
+canonical_00489,0.7,wishart,91003,0.7007355366616951,Java,True,evaluation,False
+canonical_00489,0.7,wishart,91004,0.7010844047182319,Java,True,evaluation,False
+canonical_00572,0.5,spatial,91000,0.5017953469871583,Shanghai,True,evaluation,True
+canonical_00572,0.5,spatial,91001,0.5014579888908932,Shanghai,True,evaluation,False
+canonical_00572,0.5,spatial,91002,0.4998644080088879,Shanghai,True,evaluation,False
+canonical_00572,0.5,spatial,91003,0.5038592960138447,Shanghai,True,evaluation,False
+canonical_00572,0.5,spatial,91004,0.5029066943475538,Shanghai,True,evaluation,False
+canonical_00572,0.5,temporal,91000,0.5005180500997379,Shanghai,True,evaluation,True
+canonical_00572,0.5,temporal,91001,0.4987313913929809,Shanghai,True,evaluation,False
+canonical_00572,0.5,temporal,91002,0.5002478360190167,Shanghai,True,evaluation,False
+canonical_00572,0.5,temporal,91003,0.4970952893349545,Shanghai,True,evaluation,False
+canonical_00572,0.5,temporal,91004,0.4952871512937665,Shanghai,True,evaluation,False
+canonical_00572,0.5,thermal,91000,0.4989596882392592,Shanghai,True,evaluation,True
+canonical_00572,0.5,thermal,91001,0.4989950948535002,Shanghai,True,evaluation,False
+canonical_00572,0.5,thermal,91002,0.4980069083586545,Shanghai,True,evaluation,False
+canonical_00572,0.5,thermal,91003,0.499346593451447,Shanghai,True,evaluation,False
+canonical_00572,0.5,thermal,91004,0.4983793946962383,Shanghai,True,evaluation,False
+canonical_00572,0.5,volume,91000,0.504664948352248,Shanghai,True,evaluation,True
+canonical_00572,0.5,volume,91001,0.5005591593682961,Shanghai,True,evaluation,False
+canonical_00572,0.5,volume,91002,0.4999864858229484,Shanghai,True,evaluation,False
+canonical_00572,0.5,volume,91003,0.5017234616299601,Shanghai,True,evaluation,False
+canonical_00572,0.5,volume,91004,0.4996032696939251,Shanghai,True,evaluation,False
+canonical_00572,0.5,wishart,91000,0.4999291365505557,Shanghai,True,evaluation,True
+canonical_00572,0.5,wishart,91001,0.4986863969769282,Shanghai,True,evaluation,False
+canonical_00572,0.5,wishart,91002,0.4990396704581019,Shanghai,True,evaluation,False
+canonical_00572,0.5,wishart,91003,0.500376045074497,Shanghai,True,evaluation,False
+canonical_00572,0.5,wishart,91004,0.5007162509719139,Shanghai,True,evaluation,False
+canonical_00572,0.7,spatial,91000,0.7001059017429223,Shanghai,True,evaluation,True
+canonical_00572,0.7,spatial,91001,0.7001898878730726,Shanghai,True,evaluation,False
+canonical_00572,0.7,spatial,91002,0.6980978398896375,Shanghai,True,evaluation,False
+canonical_00572,0.7,spatial,91003,0.7008171608729418,Shanghai,True,evaluation,False
+canonical_00572,0.7,spatial,91004,0.701370163879306,Shanghai,True,evaluation,False
+canonical_00572,0.7,temporal,91000,0.7045703800728946,Shanghai,True,evaluation,True
+canonical_00572,0.7,temporal,91001,0.7044622429373294,Shanghai,True,evaluation,False
+canonical_00572,0.7,temporal,91002,0.6954315412474072,Shanghai,True,evaluation,False
+canonical_00572,0.7,temporal,91003,0.7016017321244763,Shanghai,True,evaluation,False
+canonical_00572,0.7,temporal,91004,0.7051655112104932,Shanghai,True,evaluation,False
+canonical_00572,0.7,thermal,91000,0.6997749430089325,Shanghai,True,evaluation,True
+canonical_00572,0.7,thermal,91001,0.6992881618926261,Shanghai,True,evaluation,False
+canonical_00572,0.7,thermal,91002,0.6984984042262562,Shanghai,True,evaluation,False
+canonical_00572,0.7,thermal,91003,0.6999915130318108,Shanghai,True,evaluation,False
+canonical_00572,0.7,thermal,91004,0.6991899012683034,Shanghai,True,evaluation,False
+canonical_00572,0.7,volume,91000,0.6999589260133025,Shanghai,True,evaluation,True
+canonical_00572,0.7,volume,91001,0.7012052138652601,Shanghai,True,evaluation,False
+canonical_00572,0.7,volume,91002,0.7006013714733349,Shanghai,True,evaluation,False
+canonical_00572,0.7,volume,91003,0.70003599493967,Shanghai,True,evaluation,False
+canonical_00572,0.7,volume,91004,0.7003058848384341,Shanghai,True,evaluation,False
+canonical_00572,0.7,wishart,91000,0.6997799212246882,Shanghai,True,evaluation,True
+canonical_00572,0.7,wishart,91001,0.7007792590021243,Shanghai,True,evaluation,False
+canonical_00572,0.7,wishart,91002,0.6993785522558814,Shanghai,True,evaluation,False
+canonical_00572,0.7,wishart,91003,0.699262937051571,Shanghai,True,evaluation,False
+canonical_00572,0.7,wishart,91004,0.7004771878692534,Shanghai,True,evaluation,False
+canonical_00610,0.5,spatial,91000,0.5011832138874686,atacama_altiplano,True,evaluation,True
+canonical_00610,0.5,spatial,91001,0.4988481624471436,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,spatial,91002,0.5007209787431038,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,spatial,91003,0.5011627004977016,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,spatial,91004,0.5009940366810098,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,temporal,91000,0.4976653626077938,atacama_altiplano,True,evaluation,True
+canonical_00610,0.5,temporal,91001,0.5010983471437057,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,temporal,91002,0.50019685581484,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,temporal,91003,0.49879312354961,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,temporal,91004,0.4974440764996388,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,thermal,91000,0.5003103553019983,atacama_altiplano,True,evaluation,True
+canonical_00610,0.5,thermal,91001,0.5008486798135151,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,thermal,91002,0.5006464101355372,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,thermal,91003,0.5003014893717337,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,thermal,91004,0.5009256462857408,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,volume,91000,0.500462693020826,atacama_altiplano,True,evaluation,True
+canonical_00610,0.5,volume,91001,0.5000767182370389,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,volume,91002,0.4998606009758353,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,volume,91003,0.4995512657546915,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,volume,91004,0.5004262295806979,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,wishart,91000,0.5012504419470021,atacama_altiplano,True,evaluation,True
+canonical_00610,0.5,wishart,91001,0.4999573300134764,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,wishart,91002,0.4990299411000578,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,wishart,91003,0.4987155457545842,atacama_altiplano,True,evaluation,False
+canonical_00610,0.5,wishart,91004,0.5014291711354122,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,spatial,91000,0.7007625264343001,atacama_altiplano,True,evaluation,True
+canonical_00610,0.7,spatial,91001,0.7000012263973479,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,spatial,91002,0.700481828250633,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,spatial,91003,0.7006708907977774,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,spatial,91004,0.7008351521540097,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,temporal,91000,0.7027190372914626,atacama_altiplano,True,evaluation,True
+canonical_00610,0.7,temporal,91001,0.7014815595602645,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,temporal,91002,0.6988838114349983,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,temporal,91003,0.7040513364098839,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,temporal,91004,0.7009239277098717,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,thermal,91000,0.7002446225403743,atacama_altiplano,True,evaluation,True
+canonical_00610,0.7,thermal,91001,0.7005300364251238,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,thermal,91002,0.7003327077474704,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,thermal,91003,0.7002005175682556,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,thermal,91004,0.7002351038037914,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,volume,91000,0.7003142718144276,atacama_altiplano,True,evaluation,True
+canonical_00610,0.7,volume,91001,0.7009756844579963,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,volume,91002,0.6995937823301172,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,volume,91003,0.6988552295647134,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,volume,91004,0.6993123130709976,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,wishart,91000,0.7005539835148353,atacama_altiplano,True,evaluation,True
+canonical_00610,0.7,wishart,91001,0.6997014900071137,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,wishart,91002,0.6993826237894737,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,wishart,91003,0.7008469069514486,atacama_altiplano,True,evaluation,False
+canonical_00610,0.7,wishart,91004,0.701060263064084,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,spatial,91000,0.5000378719387776,atacama_altiplano,True,evaluation,True
+canonical_00763,0.5,spatial,91001,0.4998582662612207,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,spatial,91002,0.498666364050072,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,spatial,91003,0.4981557521008919,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,spatial,91004,0.4999477095180722,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,temporal,91000,0.4994252752252342,atacama_altiplano,True,evaluation,True
+canonical_00763,0.5,temporal,91001,0.4988118201408352,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,temporal,91002,0.4977080014271307,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,temporal,91003,0.4984509965384371,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,temporal,91004,0.4981967297372626,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,thermal,91000,0.4990380287940162,atacama_altiplano,True,evaluation,True
+canonical_00763,0.5,thermal,91001,0.5003639818626188,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,thermal,91002,0.4995569673388224,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,thermal,91003,0.5001356738710933,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,thermal,91004,0.4994316384705959,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,volume,91000,0.4996954504779633,atacama_altiplano,True,evaluation,True
+canonical_00763,0.5,volume,91001,0.4983910164737201,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,volume,91002,0.5004887010230857,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,volume,91003,0.5001313998936898,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,volume,91004,0.4989826589328952,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,wishart,91000,0.4998719375682686,atacama_altiplano,True,evaluation,True
+canonical_00763,0.5,wishart,91001,0.4996785962132406,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,wishart,91002,0.5006098433593477,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,wishart,91003,0.5003532770284861,atacama_altiplano,True,evaluation,False
+canonical_00763,0.5,wishart,91004,0.5022470230792347,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,spatial,91000,0.6995424654358955,atacama_altiplano,True,evaluation,True
+canonical_00763,0.7,spatial,91001,0.7005101472609977,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,spatial,91002,0.6984242327811833,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,spatial,91003,0.6985271628553463,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,spatial,91004,0.6989393887475064,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,temporal,91000,0.6957824672497245,atacama_altiplano,True,evaluation,True
+canonical_00763,0.7,temporal,91001,0.6986657022502262,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,temporal,91002,0.6998148929026402,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,temporal,91003,0.6968745027220778,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,temporal,91004,0.6983350750766807,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,thermal,91000,0.6993840143206762,atacama_altiplano,True,evaluation,True
+canonical_00763,0.7,thermal,91001,0.7001995736363427,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,thermal,91002,0.6994129513727395,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,thermal,91003,0.7001423754642908,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,thermal,91004,0.6996458996168665,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,volume,91000,0.7004236365838445,atacama_altiplano,True,evaluation,True
+canonical_00763,0.7,volume,91001,0.7007075462102432,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,volume,91002,0.7002747656099185,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,volume,91003,0.7002043961935803,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,volume,91004,0.7007844611194003,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,wishart,91000,0.6995122626983661,atacama_altiplano,True,evaluation,True
+canonical_00763,0.7,wishart,91001,0.7001849940337944,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,wishart,91002,0.699437671979841,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,wishart,91003,0.6996286259723554,atacama_altiplano,True,evaluation,False
+canonical_00763,0.7,wishart,91004,0.70004394905768,atacama_altiplano,True,evaluation,False
+canonical_00808,0.5,spatial,91000,0.5006256911222203,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,spatial,91001,0.5050750248139062,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,spatial,91002,0.5088671266999215,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,spatial,91003,0.4931097675618425,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,spatial,91004,0.5030797538115556,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,temporal,91000,0.4925121043938891,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,temporal,91001,0.4901174017479127,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,temporal,91002,0.5108807928396867,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,temporal,91003,0.4813932595778289,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,temporal,91004,0.497366903818738,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,thermal,91000,0.5028634674019977,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,thermal,91001,0.4989486068555231,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,thermal,91002,0.5018856632996773,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,thermal,91003,0.4994317842443908,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,thermal,91004,0.4993991975712133,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,volume,91000,0.4975409644019331,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,volume,91001,0.479134296025571,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,volume,91002,0.5014976945747318,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,volume,91003,0.5164279787611886,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,volume,91004,0.4726540831779249,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,wishart,91000,0.5034998183971656,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,wishart,91001,0.4932262728531689,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,wishart,91002,0.513273111103595,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,wishart,91003,0.4976187050790536,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.5,wishart,91004,0.5082189858118866,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,spatial,91000,0.7038573808754572,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,spatial,91001,0.7011746984437628,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,spatial,91002,0.7077716127958346,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,spatial,91003,0.6946929540009906,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,spatial,91004,0.6995420901151169,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,temporal,91000,0.7122856430043274,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,temporal,91001,0.7130769642840019,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,temporal,91002,0.7157831509897199,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,temporal,91003,0.687355957800094,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,temporal,91004,0.7193603005029773,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,thermal,91000,0.702548154113071,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,thermal,91001,0.6989753019561007,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,thermal,91002,0.7016851581227177,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,thermal,91003,0.6994456312968882,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,thermal,91004,0.6994106905238618,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,volume,91000,0.7062815281932467,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,volume,91001,0.6915702506862517,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,volume,91002,0.7055014878481454,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,volume,91003,0.7040501484590809,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,volume,91004,0.696545853532713,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,wishart,91000,0.6816043414705591,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,wishart,91001,0.7017918687456213,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,wishart,91002,0.7038937574218528,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,wishart,91003,0.703332909767963,Tokyo,False,outside_strict_comparison,False
+canonical_00808,0.7,wishart,91004,0.7005535634414308,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,spatial,91000,0.4985762423195174,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,spatial,91001,0.4981667823875422,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,spatial,91002,0.4982410751223585,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,spatial,91003,0.500636297644128,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,spatial,91004,0.5003240684937418,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,temporal,91000,0.49125029555728,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,temporal,91001,0.5120313607184892,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,temporal,91002,0.4984117493150145,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,temporal,91003,0.5121963894443239,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,temporal,91004,0.509081669379271,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,thermal,91000,0.4982381104388463,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,thermal,91001,0.4980101428450731,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,thermal,91002,0.4990281910728161,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,thermal,91003,0.4982801637015811,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,thermal,91004,0.4984431179374835,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,volume,91000,0.5058596478550804,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,volume,91001,0.5032888066085439,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,volume,91002,0.4967153339039244,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,volume,91003,0.4941518752174085,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,volume,91004,0.495573151968518,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,wishart,91000,0.4974212431000799,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,wishart,91001,0.4997695102038963,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,wishart,91002,0.4998228490543528,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,wishart,91003,0.5034158593059442,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.5,wishart,91004,0.4980501416187656,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,spatial,91000,0.6996277189692862,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,spatial,91001,0.6989517553583812,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,spatial,91002,0.6979733826073852,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,spatial,91003,0.7007265761804716,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,spatial,91004,0.7001753808737105,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,temporal,91000,0.6963507785595884,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,temporal,91001,0.7097539933576129,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,temporal,91002,0.7199891161484855,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,temporal,91003,0.694409542433889,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,temporal,91004,0.705524060239384,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,thermal,91000,0.6984107430356995,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,thermal,91001,0.6982675282875872,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,thermal,91002,0.6986496648970384,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,thermal,91003,0.698817405326258,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,thermal,91004,0.6986658374397992,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,volume,91000,0.6992800707785001,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,volume,91001,0.6967544443678529,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,volume,91002,0.6981709899901442,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,volume,91003,0.7018708101011677,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,volume,91004,0.7021869262676429,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,wishart,91000,0.69568524331248,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,wishart,91001,0.7005517729428129,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,wishart,91002,0.7013621091918059,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,wishart,91003,0.7026030459470408,Tokyo,False,outside_strict_comparison,False
+canonical_00810,0.7,wishart,91004,0.6984315536584008,Tokyo,False,outside_strict_comparison,False
+canonical_00825,0.5,spatial,91000,0.4996071205101487,Borneo,True,evaluation,True
+canonical_00825,0.5,spatial,91001,0.4998178939835818,Borneo,True,evaluation,False
+canonical_00825,0.5,spatial,91002,0.5004911847188499,Borneo,True,evaluation,False
+canonical_00825,0.5,spatial,91003,0.4985486552821328,Borneo,True,evaluation,False
+canonical_00825,0.5,spatial,91004,0.499270236939884,Borneo,True,evaluation,False
+canonical_00825,0.5,temporal,91000,0.4979417491943548,Borneo,True,evaluation,True
+canonical_00825,0.5,temporal,91001,0.5010567313471598,Borneo,True,evaluation,False
+canonical_00825,0.5,temporal,91002,0.5010619264537045,Borneo,True,evaluation,False
+canonical_00825,0.5,temporal,91003,0.5018116803848536,Borneo,True,evaluation,False
+canonical_00825,0.5,temporal,91004,0.5017733709419838,Borneo,True,evaluation,False
+canonical_00825,0.5,thermal,91000,0.499715898960837,Borneo,True,evaluation,True
+canonical_00825,0.5,thermal,91001,0.500901993995611,Borneo,True,evaluation,False
+canonical_00825,0.5,thermal,91002,0.500781676786934,Borneo,True,evaluation,False
+canonical_00825,0.5,thermal,91003,0.4999190740831655,Borneo,True,evaluation,False
+canonical_00825,0.5,thermal,91004,0.5004644458530156,Borneo,True,evaluation,False
+canonical_00825,0.5,volume,91000,0.499576657467354,Borneo,True,evaluation,True
+canonical_00825,0.5,volume,91001,0.500209184586296,Borneo,True,evaluation,False
+canonical_00825,0.5,volume,91002,0.4996747939384894,Borneo,True,evaluation,False
+canonical_00825,0.5,volume,91003,0.4988607598442258,Borneo,True,evaluation,False
+canonical_00825,0.5,volume,91004,0.4993716129689721,Borneo,True,evaluation,False
+canonical_00825,0.5,wishart,91000,0.4997473145972699,Borneo,True,evaluation,True
+canonical_00825,0.5,wishart,91001,0.5000776183658382,Borneo,True,evaluation,False
+canonical_00825,0.5,wishart,91002,0.499147734401224,Borneo,True,evaluation,False
+canonical_00825,0.5,wishart,91003,0.4992221431920098,Borneo,True,evaluation,False
+canonical_00825,0.5,wishart,91004,0.5004921169079739,Borneo,True,evaluation,False
+canonical_00825,0.7,spatial,91000,0.6994915185412548,Borneo,True,evaluation,True
+canonical_00825,0.7,spatial,91001,0.699473147899227,Borneo,True,evaluation,False
+canonical_00825,0.7,spatial,91002,0.6993345441103377,Borneo,True,evaluation,False
+canonical_00825,0.7,spatial,91003,0.698554840464986,Borneo,True,evaluation,False
+canonical_00825,0.7,spatial,91004,0.6993804038304083,Borneo,True,evaluation,False
+canonical_00825,0.7,temporal,91000,0.7011184374293019,Borneo,True,evaluation,True
+canonical_00825,0.7,temporal,91001,0.7014026528517991,Borneo,True,evaluation,False
+canonical_00825,0.7,temporal,91002,0.6993000809675456,Borneo,True,evaluation,False
+canonical_00825,0.7,temporal,91003,0.7036890107888195,Borneo,True,evaluation,False
+canonical_00825,0.7,temporal,91004,0.702989621798566,Borneo,True,evaluation,False
+canonical_00825,0.7,thermal,91000,0.6999746397327324,Borneo,True,evaluation,True
+canonical_00825,0.7,thermal,91001,0.7005974511821628,Borneo,True,evaluation,False
+canonical_00825,0.7,thermal,91002,0.7005036551545841,Borneo,True,evaluation,False
+canonical_00825,0.7,thermal,91003,0.7000043901186307,Borneo,True,evaluation,False
+canonical_00825,0.7,thermal,91004,0.7004048529929628,Borneo,True,evaluation,False
+canonical_00825,0.7,volume,91000,0.6987611714203639,Borneo,True,evaluation,True
+canonical_00825,0.7,volume,91001,0.6998602589522416,Borneo,True,evaluation,False
+canonical_00825,0.7,volume,91002,0.6992767423326189,Borneo,True,evaluation,False
+canonical_00825,0.7,volume,91003,0.7001022281235241,Borneo,True,evaluation,False
+canonical_00825,0.7,volume,91004,0.6996851916757768,Borneo,True,evaluation,False
+canonical_00825,0.7,wishart,91000,0.6999415479328993,Borneo,True,evaluation,True
+canonical_00825,0.7,wishart,91001,0.7001097090585435,Borneo,True,evaluation,False
+canonical_00825,0.7,wishart,91002,0.6995981956957998,Borneo,True,evaluation,False
+canonical_00825,0.7,wishart,91003,0.6998847050574667,Borneo,True,evaluation,False
+canonical_00825,0.7,wishart,91004,0.7003712489214097,Borneo,True,evaluation,False
+canonical_00828,0.5,spatial,91000,0.4993383447303374,Borneo,True,evaluation,True
+canonical_00828,0.5,spatial,91001,0.4989882493065714,Borneo,True,evaluation,False
+canonical_00828,0.5,spatial,91002,0.4994897295756093,Borneo,True,evaluation,False
+canonical_00828,0.5,spatial,91003,0.4990686495364023,Borneo,True,evaluation,False
+canonical_00828,0.5,spatial,91004,0.5013770718591756,Borneo,True,evaluation,False
+canonical_00828,0.5,temporal,91000,0.5019077503244816,Borneo,True,evaluation,True
+canonical_00828,0.5,temporal,91001,0.4998539867684253,Borneo,True,evaluation,False
+canonical_00828,0.5,temporal,91002,0.5019462587632086,Borneo,True,evaluation,False
+canonical_00828,0.5,temporal,91003,0.5002951126803327,Borneo,True,evaluation,False
+canonical_00828,0.5,temporal,91004,0.502061037412791,Borneo,True,evaluation,False
+canonical_00828,0.5,thermal,91000,0.5008181356224009,Borneo,True,evaluation,True
+canonical_00828,0.5,thermal,91001,0.4994134945114926,Borneo,True,evaluation,False
+canonical_00828,0.5,thermal,91002,0.500324574950684,Borneo,True,evaluation,False
+canonical_00828,0.5,thermal,91003,0.4999566102070895,Borneo,True,evaluation,False
+canonical_00828,0.5,thermal,91004,0.5012541392683662,Borneo,True,evaluation,False
+canonical_00828,0.5,volume,91000,0.5004675947339665,Borneo,True,evaluation,True
+canonical_00828,0.5,volume,91001,0.5006604077706591,Borneo,True,evaluation,False
+canonical_00828,0.5,volume,91002,0.4991698213443032,Borneo,True,evaluation,False
+canonical_00828,0.5,volume,91003,0.4992280047548893,Borneo,True,evaluation,False
+canonical_00828,0.5,volume,91004,0.5003624678261629,Borneo,True,evaluation,False
+canonical_00828,0.5,wishart,91000,0.5000637821055887,Borneo,True,evaluation,True
+canonical_00828,0.5,wishart,91001,0.4997897663327322,Borneo,True,evaluation,False
+canonical_00828,0.5,wishart,91002,0.500356199179218,Borneo,True,evaluation,False
+canonical_00828,0.5,wishart,91003,0.4997612011524281,Borneo,True,evaluation,False
+canonical_00828,0.5,wishart,91004,0.5001619470222327,Borneo,True,evaluation,False
+canonical_00828,0.7,spatial,91000,0.7002666046160364,Borneo,True,evaluation,True
+canonical_00828,0.7,spatial,91001,0.6987961527146918,Borneo,True,evaluation,False
+canonical_00828,0.7,spatial,91002,0.6989747419985312,Borneo,True,evaluation,False
+canonical_00828,0.7,spatial,91003,0.6983558899280135,Borneo,True,evaluation,False
+canonical_00828,0.7,spatial,91004,0.7003955762601211,Borneo,True,evaluation,False
+canonical_00828,0.7,temporal,91000,0.697228858845085,Borneo,True,evaluation,True
+canonical_00828,0.7,temporal,91001,0.69921139681278,Borneo,True,evaluation,False
+canonical_00828,0.7,temporal,91002,0.7009567155758271,Borneo,True,evaluation,False
+canonical_00828,0.7,temporal,91003,0.7003376758639142,Borneo,True,evaluation,False
+canonical_00828,0.7,temporal,91004,0.6972084499031918,Borneo,True,evaluation,False
+canonical_00828,0.7,thermal,91000,0.7007008336100953,Borneo,True,evaluation,True
+canonical_00828,0.7,thermal,91001,0.6997230840239352,Borneo,True,evaluation,False
+canonical_00828,0.7,thermal,91002,0.7002026748977145,Borneo,True,evaluation,False
+canonical_00828,0.7,thermal,91003,0.699924479280398,Borneo,True,evaluation,False
+canonical_00828,0.7,thermal,91004,0.7009837824869075,Borneo,True,evaluation,False
+canonical_00828,0.7,volume,91000,0.6998223796703474,Borneo,True,evaluation,True
+canonical_00828,0.7,volume,91001,0.6996584091778727,Borneo,True,evaluation,False
+canonical_00828,0.7,volume,91002,0.7003776118384744,Borneo,True,evaluation,False
+canonical_00828,0.7,volume,91003,0.6995964892183786,Borneo,True,evaluation,False
+canonical_00828,0.7,volume,91004,0.6996667186654432,Borneo,True,evaluation,False
+canonical_00828,0.7,wishart,91000,0.6995663325534948,Borneo,True,evaluation,True
+canonical_00828,0.7,wishart,91001,0.7001047663918043,Borneo,True,evaluation,False
+canonical_00828,0.7,wishart,91002,0.7004553867066781,Borneo,True,evaluation,False
+canonical_00828,0.7,wishart,91003,0.7004554791911483,Borneo,True,evaluation,False
+canonical_00828,0.7,wishart,91004,0.7006147466517907,Borneo,True,evaluation,False
+canonical_00906,0.5,spatial,91000,0.4999583232410463,Amazon floodplain,True,evaluation,True
+canonical_00906,0.5,spatial,91001,0.4992276231286041,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,spatial,91002,0.5014579128121385,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,spatial,91003,0.5019227824233501,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,spatial,91004,0.5017449228778152,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,temporal,91000,0.4887569611272423,Amazon floodplain,True,evaluation,True
+canonical_00906,0.5,temporal,91001,0.4935938938816495,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,temporal,91002,0.5032235685347054,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,temporal,91003,0.4975054804621415,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,temporal,91004,0.5008168454836078,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,thermal,91000,0.4990601156674862,Amazon floodplain,True,evaluation,True
+canonical_00906,0.5,thermal,91001,0.499140091641744,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,thermal,91002,0.5030653844401586,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,thermal,91003,0.5024401272000937,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,thermal,91004,0.500721088493515,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,volume,91000,0.5010613947154909,Amazon floodplain,True,evaluation,True
+canonical_00906,0.5,volume,91001,0.4974547758234875,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,volume,91002,0.5015734228756169,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,volume,91003,0.5005192368980741,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,volume,91004,0.5006921520244365,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,wishart,91000,0.4986806485935141,Amazon floodplain,True,evaluation,True
+canonical_00906,0.5,wishart,91001,0.5023874005979997,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,wishart,91002,0.4999608324420708,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,wishart,91003,0.4992583711240454,Amazon floodplain,True,evaluation,False
+canonical_00906,0.5,wishart,91004,0.4996097202949748,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,spatial,91000,0.698876349453855,Amazon floodplain,True,evaluation,True
+canonical_00906,0.7,spatial,91001,0.6985983991771914,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,spatial,91002,0.6988458251258415,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,spatial,91003,0.6987788351236193,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,spatial,91004,0.700431607233679,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,temporal,91000,0.7001578103053283,Amazon floodplain,True,evaluation,True
+canonical_00906,0.7,temporal,91001,0.6881048101633,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,temporal,91002,0.7019253054063648,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,temporal,91003,0.6978838313782284,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,temporal,91004,0.7018288241608068,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,thermal,91000,0.6994060743932914,Amazon floodplain,True,evaluation,True
+canonical_00906,0.7,thermal,91001,0.6993208766625078,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,thermal,91002,0.7020263388559557,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,thermal,91003,0.70142576104851,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,thermal,91004,0.7007796384780923,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,volume,91000,0.6996893279893218,Amazon floodplain,True,evaluation,True
+canonical_00906,0.7,volume,91001,0.6996884578200947,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,volume,91002,0.700634874275171,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,volume,91003,0.7009791763656883,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,volume,91004,0.6996855346472298,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,wishart,91000,0.7016913703323457,Amazon floodplain,True,evaluation,True
+canonical_00906,0.7,wishart,91001,0.7010127722490446,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,wishart,91002,0.7013133255194173,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,wishart,91003,0.700915464665606,Amazon floodplain,True,evaluation,False
+canonical_00906,0.7,wishart,91004,0.7005946111301887,Amazon floodplain,True,evaluation,False
+canonical_00908,0.5,spatial,91000,0.5003253728683509,Congo Basin,True,evaluation,True
+canonical_00908,0.5,spatial,91001,0.5001438963010604,Congo Basin,True,evaluation,False
+canonical_00908,0.5,spatial,91002,0.4997540567118133,Congo Basin,True,evaluation,False
+canonical_00908,0.5,spatial,91003,0.5002837010684009,Congo Basin,True,evaluation,False
+canonical_00908,0.5,spatial,91004,0.5001264613823696,Congo Basin,True,evaluation,False
+canonical_00908,0.5,temporal,91000,0.5003741030953122,Congo Basin,True,evaluation,True
+canonical_00908,0.5,temporal,91001,0.5003649552489079,Congo Basin,True,evaluation,False
+canonical_00908,0.5,temporal,91002,0.5019213716402577,Congo Basin,True,evaluation,False
+canonical_00908,0.5,temporal,91003,0.5018105160736194,Congo Basin,True,evaluation,False
+canonical_00908,0.5,temporal,91004,0.5009808189166035,Congo Basin,True,evaluation,False
+canonical_00908,0.5,thermal,91000,0.4991667382864582,Congo Basin,True,evaluation,True
+canonical_00908,0.5,thermal,91001,0.4993602351511381,Congo Basin,True,evaluation,False
+canonical_00908,0.5,thermal,91002,0.4994660534497272,Congo Basin,True,evaluation,False
+canonical_00908,0.5,thermal,91003,0.4995461041268387,Congo Basin,True,evaluation,False
+canonical_00908,0.5,thermal,91004,0.4993726642339993,Congo Basin,True,evaluation,False
+canonical_00908,0.5,volume,91000,0.5006151039197545,Congo Basin,True,evaluation,True
+canonical_00908,0.5,volume,91001,0.4997315440048181,Congo Basin,True,evaluation,False
+canonical_00908,0.5,volume,91002,0.4998075219480049,Congo Basin,True,evaluation,False
+canonical_00908,0.5,volume,91003,0.5001527715838359,Congo Basin,True,evaluation,False
+canonical_00908,0.5,volume,91004,0.5002442669967723,Congo Basin,True,evaluation,False
+canonical_00908,0.5,wishart,91000,0.499265138460171,Congo Basin,True,evaluation,True
+canonical_00908,0.5,wishart,91001,0.5008237425124779,Congo Basin,True,evaluation,False
+canonical_00908,0.5,wishart,91002,0.5000391343586529,Congo Basin,True,evaluation,False
+canonical_00908,0.5,wishart,91003,0.5001645487035106,Congo Basin,True,evaluation,False
+canonical_00908,0.5,wishart,91004,0.4995276004144153,Congo Basin,True,evaluation,False
+canonical_00908,0.7,spatial,91000,0.6993080465658159,Congo Basin,True,evaluation,True
+canonical_00908,0.7,spatial,91001,0.6997852999070762,Congo Basin,True,evaluation,False
+canonical_00908,0.7,spatial,91002,0.698967785027365,Congo Basin,True,evaluation,False
+canonical_00908,0.7,spatial,91003,0.6992204290226499,Congo Basin,True,evaluation,False
+canonical_00908,0.7,spatial,91004,0.6997257992975945,Congo Basin,True,evaluation,False
+canonical_00908,0.7,temporal,91000,0.7008657797435315,Congo Basin,True,evaluation,True
+canonical_00908,0.7,temporal,91001,0.7005809066251392,Congo Basin,True,evaluation,False
+canonical_00908,0.7,temporal,91002,0.6989108844153888,Congo Basin,True,evaluation,False
+canonical_00908,0.7,temporal,91003,0.6993180013118958,Congo Basin,True,evaluation,False
+canonical_00908,0.7,temporal,91004,0.6971262961962309,Congo Basin,True,evaluation,False
+canonical_00908,0.7,thermal,91000,0.6987651940601964,Congo Basin,True,evaluation,True
+canonical_00908,0.7,thermal,91001,0.6989043459245132,Congo Basin,True,evaluation,False
+canonical_00908,0.7,thermal,91002,0.6988809593161567,Congo Basin,True,evaluation,False
+canonical_00908,0.7,thermal,91003,0.6989956270010226,Congo Basin,True,evaluation,False
+canonical_00908,0.7,thermal,91004,0.6988891774023639,Congo Basin,True,evaluation,False
+canonical_00908,0.7,volume,91000,0.6997020459860129,Congo Basin,True,evaluation,True
+canonical_00908,0.7,volume,91001,0.6993308761652052,Congo Basin,True,evaluation,False
+canonical_00908,0.7,volume,91002,0.7001600257697743,Congo Basin,True,evaluation,False
+canonical_00908,0.7,volume,91003,0.7002942025738509,Congo Basin,True,evaluation,False
+canonical_00908,0.7,volume,91004,0.6995390795043441,Congo Basin,True,evaluation,False
+canonical_00908,0.7,wishart,91000,0.6991749484558455,Congo Basin,True,evaluation,True
+canonical_00908,0.7,wishart,91001,0.6998278429258055,Congo Basin,True,evaluation,False
+canonical_00908,0.7,wishart,91002,0.7001850897406887,Congo Basin,True,evaluation,False
+canonical_00908,0.7,wishart,91003,0.6999567611557014,Congo Basin,True,evaluation,False
+canonical_00908,0.7,wishart,91004,0.6999867844008615,Congo Basin,True,evaluation,False
+canonical_00929,0.5,spatial,91000,0.4995785326056056,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,spatial,91001,0.5027862378425778,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,spatial,91002,0.5024570233825619,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,spatial,91003,0.5030333360023779,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,spatial,91004,0.5004791527765048,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,temporal,91000,0.4890550174347269,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,temporal,91001,0.4981729576254282,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,temporal,91002,0.5124970954511237,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,temporal,91003,0.4870031439775577,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,temporal,91004,0.5034719138774378,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,thermal,91000,0.4999699387299966,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,thermal,91001,0.5000270030420936,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,thermal,91002,0.4982298451580877,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,thermal,91003,0.5013258807451739,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,thermal,91004,0.5003245496700509,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,volume,91000,0.4906827596175864,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,volume,91001,0.5029822195151309,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,volume,91002,0.497801811987648,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,volume,91003,0.5075939816761859,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,volume,91004,0.5026842023685948,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,wishart,91000,0.5068479875684735,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,wishart,91001,0.5017841794954144,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,wishart,91002,0.4912712262046407,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,wishart,91003,0.4905001198699418,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.5,wishart,91004,0.4816045160937483,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,spatial,91000,0.6998861447750289,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,spatial,91001,0.7002947885352171,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,spatial,91002,0.6995742707016129,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,spatial,91003,0.7022758644368972,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,spatial,91004,0.6998617668036885,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,temporal,91000,0.6863821175532357,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,temporal,91001,0.7000172817735395,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,temporal,91002,0.7053920265759223,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,temporal,91003,0.6718535164034777,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,temporal,91004,0.6934088240307541,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,thermal,91000,0.7016111608820681,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,thermal,91001,0.700975824770147,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,thermal,91002,0.7003678964325006,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,thermal,91003,0.7023560610618493,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,thermal,91004,0.7015344051987119,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,volume,91000,0.7038909068004238,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,volume,91001,0.7060133964679454,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,volume,91002,0.7067320955494272,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,volume,91003,0.701654773251453,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,volume,91004,0.7028094842393822,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,wishart,91000,0.7021707408087327,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,wishart,91001,0.7081717241923788,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,wishart,91002,0.702421187536926,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,wishart,91003,0.7019187685200855,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00929,0.7,wishart,91004,0.696363944233385,Amazon floodplain,False,outside_strict_comparison,False
+canonical_00935,0.5,spatial,91000,0.5006823657963663,Congo Basin,True,evaluation,True
+canonical_00935,0.5,spatial,91001,0.5013188646699229,Congo Basin,True,evaluation,False
+canonical_00935,0.5,spatial,91002,0.5002236517449574,Congo Basin,True,evaluation,False
+canonical_00935,0.5,spatial,91003,0.4997697385971202,Congo Basin,True,evaluation,False
+canonical_00935,0.5,spatial,91004,0.5005517774276158,Congo Basin,True,evaluation,False
+canonical_00935,0.5,temporal,91000,0.4991844445716002,Congo Basin,True,evaluation,True
+canonical_00935,0.5,temporal,91001,0.4992271825862809,Congo Basin,True,evaluation,False
+canonical_00935,0.5,temporal,91002,0.50103453411836,Congo Basin,True,evaluation,False
+canonical_00935,0.5,temporal,91003,0.4998112522306742,Congo Basin,True,evaluation,False
+canonical_00935,0.5,temporal,91004,0.4989020209704959,Congo Basin,True,evaluation,False
+canonical_00935,0.5,thermal,91000,0.5013908215246353,Congo Basin,True,evaluation,True
+canonical_00935,0.5,thermal,91001,0.5004626237451434,Congo Basin,True,evaluation,False
+canonical_00935,0.5,thermal,91002,0.4997245539647619,Congo Basin,True,evaluation,False
+canonical_00935,0.5,thermal,91003,0.5000208301732164,Congo Basin,True,evaluation,False
+canonical_00935,0.5,thermal,91004,0.5014247684965132,Congo Basin,True,evaluation,False
+canonical_00935,0.5,volume,91000,0.5014610668605578,Congo Basin,True,evaluation,True
+canonical_00935,0.5,volume,91001,0.4995657238414138,Congo Basin,True,evaluation,False
+canonical_00935,0.5,volume,91002,0.5001161779960858,Congo Basin,True,evaluation,False
+canonical_00935,0.5,volume,91003,0.5006088483903556,Congo Basin,True,evaluation,False
+canonical_00935,0.5,volume,91004,0.5003764153507084,Congo Basin,True,evaluation,False
+canonical_00935,0.5,wishart,91000,0.5001836678726742,Congo Basin,True,evaluation,True
+canonical_00935,0.5,wishart,91001,0.4997302184550063,Congo Basin,True,evaluation,False
+canonical_00935,0.5,wishart,91002,0.4998197613424437,Congo Basin,True,evaluation,False
+canonical_00935,0.5,wishart,91003,0.4997622974895339,Congo Basin,True,evaluation,False
+canonical_00935,0.5,wishart,91004,0.5000599319883481,Congo Basin,True,evaluation,False
+canonical_00935,0.7,spatial,91000,0.7000931486913291,Congo Basin,True,evaluation,True
+canonical_00935,0.7,spatial,91001,0.7012944312654907,Congo Basin,True,evaluation,False
+canonical_00935,0.7,spatial,91002,0.6994706807072708,Congo Basin,True,evaluation,False
+canonical_00935,0.7,spatial,91003,0.6995709809653419,Congo Basin,True,evaluation,False
+canonical_00935,0.7,spatial,91004,0.7006901259617354,Congo Basin,True,evaluation,False
+canonical_00935,0.7,temporal,91000,0.7007183097921215,Congo Basin,True,evaluation,True
+canonical_00935,0.7,temporal,91001,0.7012013306716427,Congo Basin,True,evaluation,False
+canonical_00935,0.7,temporal,91002,0.7029482408090435,Congo Basin,True,evaluation,False
+canonical_00935,0.7,temporal,91003,0.6988932514041861,Congo Basin,True,evaluation,False
+canonical_00935,0.7,temporal,91004,0.7005441814478128,Congo Basin,True,evaluation,False
+canonical_00935,0.7,thermal,91000,0.700956783258271,Congo Basin,True,evaluation,True
+canonical_00935,0.7,thermal,91001,0.7003437416504437,Congo Basin,True,evaluation,False
+canonical_00935,0.7,thermal,91002,0.6999043258635811,Congo Basin,True,evaluation,False
+canonical_00935,0.7,thermal,91003,0.7000955205298173,Congo Basin,True,evaluation,False
+canonical_00935,0.7,thermal,91004,0.7009126075234267,Congo Basin,True,evaluation,False
+canonical_00935,0.7,volume,91000,0.6996972091478093,Congo Basin,True,evaluation,True
+canonical_00935,0.7,volume,91001,0.6997838037557571,Congo Basin,True,evaluation,False
+canonical_00935,0.7,volume,91002,0.6995827724579707,Congo Basin,True,evaluation,False
+canonical_00935,0.7,volume,91003,0.7002460964585798,Congo Basin,True,evaluation,False
+canonical_00935,0.7,volume,91004,0.7006486363821282,Congo Basin,True,evaluation,False
+canonical_00935,0.7,wishart,91000,0.6998253670268023,Congo Basin,True,evaluation,True
+canonical_00935,0.7,wishart,91001,0.7006892129351219,Congo Basin,True,evaluation,False
+canonical_00935,0.7,wishart,91002,0.7005106098625993,Congo Basin,True,evaluation,False
+canonical_00935,0.7,wishart,91003,0.6999910260572982,Congo Basin,True,evaluation,False
+canonical_00935,0.7,wishart,91004,0.6996961693614291,Congo Basin,True,evaluation,False
+canonical_00968,0.5,spatial,91000,0.4984521319043549,alaska_tundra,True,evaluation,True
+canonical_00968,0.5,spatial,91001,0.4990282681209403,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,spatial,91002,0.5001144291000849,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,spatial,91003,0.5002541303838954,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,spatial,91004,0.5004607708242736,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,temporal,91000,0.499720164336045,alaska_tundra,True,evaluation,True
+canonical_00968,0.5,temporal,91001,0.5038488205302907,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,temporal,91002,0.4996551331889626,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,temporal,91003,0.5012460132573408,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,temporal,91004,0.5005369491328703,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,thermal,91000,0.499897277558983,alaska_tundra,True,evaluation,True
+canonical_00968,0.5,thermal,91001,0.5003360088712192,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,thermal,91002,0.5000207821150151,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,thermal,91003,0.4995484660493541,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,thermal,91004,0.500056485383896,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,volume,91000,0.5003418138855771,alaska_tundra,True,evaluation,True
+canonical_00968,0.5,volume,91001,0.4999628139887792,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,volume,91002,0.49917197318066,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,volume,91003,0.4991314214917827,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,volume,91004,0.5000549781508544,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,wishart,91000,0.4994630833798646,alaska_tundra,True,evaluation,True
+canonical_00968,0.5,wishart,91001,0.5001341939189836,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,wishart,91002,0.4994858401442815,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,wishart,91003,0.5005580823007914,alaska_tundra,True,evaluation,False
+canonical_00968,0.5,wishart,91004,0.5000327079449074,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,spatial,91000,0.6986957002829571,alaska_tundra,True,evaluation,True
+canonical_00968,0.7,spatial,91001,0.6997027548533651,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,spatial,91002,0.7002081679974341,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,spatial,91003,0.7004016038243417,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,spatial,91004,0.7004180965802886,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,temporal,91000,0.6999732478371002,alaska_tundra,True,evaluation,True
+canonical_00968,0.7,temporal,91001,0.7019919766218712,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,temporal,91002,0.7016988356280244,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,temporal,91003,0.6984916828931976,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,temporal,91004,0.7008544591198962,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,thermal,91000,0.6998278428212185,alaska_tundra,True,evaluation,True
+canonical_00968,0.7,thermal,91001,0.7000394759909829,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,thermal,91002,0.6998161959231736,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,thermal,91003,0.6996062956679023,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,thermal,91004,0.7000396776440525,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,volume,91000,0.700214621255824,alaska_tundra,True,evaluation,True
+canonical_00968,0.7,volume,91001,0.699819499231359,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,volume,91002,0.6998730002300896,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,volume,91003,0.700230005073322,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,volume,91004,0.6997591803222132,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,wishart,91000,0.6997427402188957,alaska_tundra,True,evaluation,True
+canonical_00968,0.7,wishart,91001,0.7003973477688612,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,wishart,91002,0.7002585996393407,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,wishart,91003,0.700304262786844,alaska_tundra,True,evaluation,False
+canonical_00968,0.7,wishart,91004,0.7001119459907216,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,spatial,91000,0.5003645351163067,alaska_tundra,True,evaluation,True
+canonical_00993,0.5,spatial,91001,0.5018716798727326,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,spatial,91002,0.5014834179995229,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,spatial,91003,0.5009823084163437,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,spatial,91004,0.5018985739052755,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,temporal,91000,0.4983774587371232,alaska_tundra,True,evaluation,True
+canonical_00993,0.5,temporal,91001,0.5012316410078639,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,temporal,91002,0.4995896160728841,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,temporal,91003,0.5003333210667001,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,temporal,91004,0.4982002729547953,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,thermal,91000,0.4995948986739575,alaska_tundra,True,evaluation,True
+canonical_00993,0.5,thermal,91001,0.4998230981463639,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,thermal,91002,0.5000679661727994,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,thermal,91003,0.4999116510063435,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,thermal,91004,0.4998702532141988,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,volume,91000,0.5010166368239516,alaska_tundra,True,evaluation,True
+canonical_00993,0.5,volume,91001,0.4996419732276836,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,volume,91002,0.5002703039633868,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,volume,91003,0.4997552560499546,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,volume,91004,0.5003691564547793,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,wishart,91000,0.5006160781254209,alaska_tundra,True,evaluation,True
+canonical_00993,0.5,wishart,91001,0.4994596872060652,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,wishart,91002,0.4987797845159675,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,wishart,91003,0.4990183916826725,alaska_tundra,True,evaluation,False
+canonical_00993,0.5,wishart,91004,0.4998482164927262,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,spatial,91000,0.7002708477622479,alaska_tundra,True,evaluation,True
+canonical_00993,0.7,spatial,91001,0.7012322611051695,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,spatial,91002,0.7007712814382411,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,spatial,91003,0.7001795464222405,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,spatial,91004,0.7003926382123103,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,temporal,91000,0.6987231207004282,alaska_tundra,True,evaluation,True
+canonical_00993,0.7,temporal,91001,0.6971606176934503,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,temporal,91002,0.7004756565526769,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,temporal,91003,0.6985350765990672,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,temporal,91004,0.6975966404629266,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,thermal,91000,0.6996889235422167,alaska_tundra,True,evaluation,True
+canonical_00993,0.7,thermal,91001,0.6999059511840177,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,thermal,91002,0.7000316538236291,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,thermal,91003,0.6998498257080167,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,thermal,91004,0.6999365632796496,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,volume,91000,0.699822752450475,alaska_tundra,True,evaluation,True
+canonical_00993,0.7,volume,91001,0.7004423105212809,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,volume,91002,0.7000859622500797,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,volume,91003,0.7000866399445324,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,volume,91004,0.699942646142218,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,wishart,91000,0.6999022880592115,alaska_tundra,True,evaluation,True
+canonical_00993,0.7,wishart,91001,0.6992263760045855,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,wishart,91002,0.700019128249247,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,wishart,91003,0.6997332313989968,alaska_tundra,True,evaluation,False
+canonical_00993,0.7,wishart,91004,0.6996269429375848,alaska_tundra,True,evaluation,False

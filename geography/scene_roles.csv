@@ -1,0 +1,1001 @@
+scene,region,legacy,role,reason,strict_observations,nested_observations
+canonical_00000,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00001,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00002,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00003,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00004,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00005,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00006,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00007,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00008,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00009,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00010,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00011,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00012,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00013,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00014,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00015,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00016,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00017,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00018,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00019,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00020,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00021,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00022,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00023,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00024,Australian interior,train,evaluation,paper_cohort,50,10
+canonical_00025,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00026,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00027,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00028,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00029,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00030,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00031,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00032,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00033,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00034,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00035,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00036,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00037,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00038,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00039,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00040,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00041,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00042,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00043,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00044,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00045,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00046,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00047,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00048,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00049,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00050,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00051,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00052,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00053,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00054,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00055,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00056,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00057,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00058,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00059,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00060,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00061,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00062,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00063,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00064,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00065,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00066,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00067,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00068,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00069,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00070,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00071,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00072,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00073,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00074,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00075,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00076,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00077,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00078,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00079,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00080,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00081,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00082,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00083,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00084,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00085,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00086,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00087,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00088,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00089,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00090,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00091,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00092,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00093,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00094,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00095,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00096,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00097,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00098,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00099,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00100,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00101,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00102,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00103,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00104,Mississippi Delta,train,evaluation,paper_cohort,50,10
+canonical_00105,Sahara,train,train,retained_legacy_group,0,0
+canonical_00106,Sahara,train,train,retained_legacy_group,0,0
+canonical_00107,Sahara,train,train,retained_legacy_group,0,0
+canonical_00108,Sahara,train,train,retained_legacy_group,0,0
+canonical_00109,Sahara,train,train,retained_legacy_group,0,0
+canonical_00110,Sahara,train,train,retained_legacy_group,0,0
+canonical_00111,Sahara,train,train,retained_legacy_group,0,0
+canonical_00112,Sahara,train,train,retained_legacy_group,0,0
+canonical_00113,Sahara,train,train,retained_legacy_group,0,0
+canonical_00114,Sahara,train,train,retained_legacy_group,0,0
+canonical_00115,Sahara,train,train,retained_legacy_group,0,0
+canonical_00116,Sahara,train,train,retained_legacy_group,0,0
+canonical_00117,Sahara,train,train,retained_legacy_group,0,0
+canonical_00118,Sahara,train,train,retained_legacy_group,0,0
+canonical_00119,Sahara,train,train,retained_legacy_group,0,0
+canonical_00120,Sahara,train,train,retained_legacy_group,0,0
+canonical_00121,Sahara,train,train,retained_legacy_group,0,0
+canonical_00122,Sahara,train,train,retained_legacy_group,0,0
+canonical_00123,Sahara,train,train,retained_legacy_group,0,0
+canonical_00124,Sahara,train,train,retained_legacy_group,0,0
+canonical_00125,Sahara,train,train,retained_legacy_group,0,0
+canonical_00126,Sahara,train,train,retained_legacy_group,0,0
+canonical_00127,Sahara,train,train,retained_legacy_group,0,0
+canonical_00128,Sahara,train,train,retained_legacy_group,0,0
+canonical_00129,Sahara,train,train,retained_legacy_group,0,0
+canonical_00130,Sahara,train,train,retained_legacy_group,0,0
+canonical_00131,Sahara,train,train,retained_legacy_group,0,0
+canonical_00132,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00133,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00134,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00135,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00136,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00137,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00138,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00139,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00140,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00141,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00142,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00143,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00144,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00145,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00146,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00147,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00148,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00149,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00150,Shanghai,train,evaluation,paper_cohort,25,5
+canonical_00151,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00152,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00153,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00154,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00155,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00156,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00157,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00158,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00159,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00160,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00161,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00162,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00163,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00164,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00165,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00166,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00167,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00168,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00169,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00170,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00171,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00172,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00173,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00174,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00175,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00176,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00177,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00178,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00179,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00180,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00181,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00182,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00183,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00184,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00185,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00186,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00187,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00188,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00189,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00190,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00191,Australian interior,train,evaluation,paper_cohort,50,10
+canonical_00192,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00193,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00194,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00195,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00196,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00197,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00198,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00199,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00200,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00201,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00202,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00203,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00204,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00205,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00206,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00207,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00208,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00209,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00210,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00211,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00212,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00213,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00214,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00215,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00216,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00217,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00218,California Central Valley,train,evaluation,paper_cohort,0,0
+canonical_00219,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00220,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00221,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00222,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00223,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00224,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00225,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00226,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00227,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00228,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00229,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00230,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00231,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00232,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00233,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00234,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00235,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00236,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00237,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00238,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00239,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00240,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00241,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00242,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00243,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00244,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00245,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00246,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00247,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00248,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00249,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00250,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00251,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00252,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00253,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00254,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00255,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00256,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00257,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00258,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00259,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00260,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00261,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00262,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00263,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00264,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00265,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00266,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00267,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00268,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00269,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00270,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00271,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00272,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00273,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00274,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00275,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00276,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00277,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00278,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00279,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00280,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00281,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00282,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00283,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00284,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00285,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00286,Java,train,evaluation,paper_cohort,50,10
+canonical_00287,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00288,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00289,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00290,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00291,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00292,Mississippi Delta,train,evaluation,paper_cohort,50,10
+canonical_00293,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00294,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00295,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00296,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00297,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00298,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00299,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00300,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00301,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00302,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00303,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00304,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00305,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00306,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00307,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00308,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00309,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00310,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00311,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00312,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00313,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00314,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00315,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00316,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00317,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00318,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00319,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00320,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00321,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00322,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00323,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00324,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00325,Mississippi Delta,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00326,Sahara,train,train,retained_legacy_group,0,0
+canonical_00327,Sahara,train,train,retained_legacy_group,0,0
+canonical_00328,Sahara,train,train,retained_legacy_group,0,0
+canonical_00329,Sahara,train,train,retained_legacy_group,0,0
+canonical_00330,Sahara,train,train,retained_legacy_group,0,0
+canonical_00331,Sahara,train,train,retained_legacy_group,0,0
+canonical_00332,Sahara,train,train,retained_legacy_group,0,0
+canonical_00333,Sahara,train,train,retained_legacy_group,0,0
+canonical_00334,Sahara,train,train,retained_legacy_group,0,0
+canonical_00335,Sahara,train,train,retained_legacy_group,0,0
+canonical_00336,Sahara,train,train,retained_legacy_group,0,0
+canonical_00337,Sahara,train,train,retained_legacy_group,0,0
+canonical_00338,Sahara,train,train,retained_legacy_group,0,0
+canonical_00339,Sahara,train,train,retained_legacy_group,0,0
+canonical_00340,Sahara,train,train,retained_legacy_group,0,0
+canonical_00341,Sahara,train,train,retained_legacy_group,0,0
+canonical_00342,Sahara,train,train,retained_legacy_group,0,0
+canonical_00343,Sahara,train,train,retained_legacy_group,0,0
+canonical_00344,Sahara,train,train,retained_legacy_group,0,0
+canonical_00345,Sahara,train,train,retained_legacy_group,0,0
+canonical_00346,Sahara,train,train,retained_legacy_group,0,0
+canonical_00347,Sahara,train,train,retained_legacy_group,0,0
+canonical_00348,Sahara,train,train,retained_legacy_group,0,0
+canonical_00349,Sahara,train,train,retained_legacy_group,0,0
+canonical_00350,Sahara,train,train,retained_legacy_group,0,0
+canonical_00351,Sahara,train,train,retained_legacy_group,0,0
+canonical_00352,Sahara,train,train,retained_legacy_group,0,0
+canonical_00353,Sahara,train,train,retained_legacy_group,0,0
+canonical_00354,Sahara,train,train,retained_legacy_group,0,0
+canonical_00355,Sahara,train,train,retained_legacy_group,0,0
+canonical_00356,Sahara,train,train,retained_legacy_group,0,0
+canonical_00357,Sahara,train,train,retained_legacy_group,0,0
+canonical_00358,Sahara,train,train,retained_legacy_group,0,0
+canonical_00359,Sahara,train,train,retained_legacy_group,0,0
+canonical_00360,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00361,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00362,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00363,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00364,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00365,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00366,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00367,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00368,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00369,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00370,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00371,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00372,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00373,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00374,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00375,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00376,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00377,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00378,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00379,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00380,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00381,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00382,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00383,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00384,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00385,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00386,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00387,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00388,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00389,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00390,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00391,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00392,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00393,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00394,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00395,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00396,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00397,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00398,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00399,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00400,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00401,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00402,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00403,Australian interior,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00404,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00405,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00406,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00407,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00408,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00409,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00410,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00411,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00412,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00413,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00414,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00415,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00416,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00417,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00418,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00419,California Central Valley,train,evaluation,paper_cohort,50,10
+canonical_00420,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00421,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00422,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00423,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00424,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00425,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00426,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00427,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00428,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00429,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00430,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00431,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00432,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00433,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00434,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00435,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00436,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00437,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00438,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00439,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00440,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00441,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00442,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00443,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00444,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00445,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00446,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00447,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00448,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00449,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00450,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00451,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00452,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00453,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00454,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00455,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00456,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00457,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00458,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00459,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00460,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00461,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00462,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00463,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00464,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00465,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00466,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00467,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00468,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00469,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00470,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00471,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00472,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00473,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00474,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00475,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00476,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00477,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00478,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00479,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00480,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00481,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00482,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00483,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00484,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00485,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00486,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00487,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00488,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00489,Java,train,evaluation,paper_cohort,50,10
+canonical_00490,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00491,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00492,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00493,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00494,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00495,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00496,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00497,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00498,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00499,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00500,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00501,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00502,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00503,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00504,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00505,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00506,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00507,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00508,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00509,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00510,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00511,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00512,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00513,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00514,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00515,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00516,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00517,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00518,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00519,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00520,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00521,Sahara,train,train,retained_legacy_group,0,0
+canonical_00522,Sahara,train,train,retained_legacy_group,0,0
+canonical_00523,Sahara,train,train,retained_legacy_group,0,0
+canonical_00524,Sahara,train,train,retained_legacy_group,0,0
+canonical_00525,Sahara,train,train,retained_legacy_group,0,0
+canonical_00526,Sahara,train,train,retained_legacy_group,0,0
+canonical_00527,Sahara,train,train,retained_legacy_group,0,0
+canonical_00528,Sahara,train,train,retained_legacy_group,0,0
+canonical_00529,Sahara,train,train,retained_legacy_group,0,0
+canonical_00530,Sahara,train,train,retained_legacy_group,0,0
+canonical_00531,Sahara,train,train,retained_legacy_group,0,0
+canonical_00532,Sahara,train,train,retained_legacy_group,0,0
+canonical_00533,Sahara,train,train,retained_legacy_group,0,0
+canonical_00534,Sahara,train,train,retained_legacy_group,0,0
+canonical_00535,Sahara,train,train,retained_legacy_group,0,0
+canonical_00536,Sahara,train,train,retained_legacy_group,0,0
+canonical_00537,Sahara,train,train,retained_legacy_group,0,0
+canonical_00538,Sahara,train,train,retained_legacy_group,0,0
+canonical_00539,Sahara,train,train,retained_legacy_group,0,0
+canonical_00540,Sahara,train,train,retained_legacy_group,0,0
+canonical_00541,Sahara,train,train,retained_legacy_group,0,0
+canonical_00542,Sahara,train,train,retained_legacy_group,0,0
+canonical_00543,Sahara,train,train,retained_legacy_group,0,0
+canonical_00544,Sahara,train,train,retained_legacy_group,0,0
+canonical_00545,Sahara,train,train,retained_legacy_group,0,0
+canonical_00546,Sahara,train,train,retained_legacy_group,0,0
+canonical_00547,Sahara,train,train,retained_legacy_group,0,0
+canonical_00548,Sahara,train,train,retained_legacy_group,0,0
+canonical_00549,Sahara,train,train,retained_legacy_group,0,0
+canonical_00550,Sahara,train,train,retained_legacy_group,0,0
+canonical_00551,Sahara,train,train,retained_legacy_group,0,0
+canonical_00552,Sahara,train,train,retained_legacy_group,0,0
+canonical_00553,Sahara,train,train,retained_legacy_group,0,0
+canonical_00554,Sahara,train,train,retained_legacy_group,0,0
+canonical_00555,Sahara,train,train,retained_legacy_group,0,0
+canonical_00556,Sahara,train,train,retained_legacy_group,0,0
+canonical_00557,Sahara,train,train,retained_legacy_group,0,0
+canonical_00558,Sahara,train,train,retained_legacy_group,0,0
+canonical_00559,Sahara,train,train,retained_legacy_group,0,0
+canonical_00560,Sahara,train,train,retained_legacy_group,0,0
+canonical_00561,Sahara,train,train,retained_legacy_group,0,0
+canonical_00562,Sahara,train,train,retained_legacy_group,0,0
+canonical_00563,Sahara,train,train,retained_legacy_group,0,0
+canonical_00564,Sahara,train,train,retained_legacy_group,0,0
+canonical_00565,Sahara,train,train,retained_legacy_group,0,0
+canonical_00566,Sahara,train,train,retained_legacy_group,0,0
+canonical_00567,Sahara,train,train,retained_legacy_group,0,0
+canonical_00568,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00569,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00570,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00571,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00572,Shanghai,train,evaluation,paper_cohort,50,10
+canonical_00573,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00574,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00575,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00576,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00577,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00578,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00579,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00580,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00581,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00582,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00583,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00584,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00585,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00586,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00587,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00588,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00589,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00590,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00591,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00592,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00593,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00594,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00595,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00596,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00597,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00598,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00599,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00600,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00601,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00602,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00603,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00604,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00605,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00606,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00607,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00608,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00609,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00610,atacama_altiplano,train,evaluation,paper_cohort,50,10
+canonical_00611,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00612,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00613,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00614,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00615,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00616,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00617,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00618,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00619,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00620,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00621,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00622,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00623,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00624,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00625,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00626,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00627,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00628,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00629,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00630,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00631,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00632,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00633,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00634,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00635,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00636,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00637,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00638,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00639,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00640,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00641,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00642,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00643,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00644,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00645,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00646,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00647,California Central Valley,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00648,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00649,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00650,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00651,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00652,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00653,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00654,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00655,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00656,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00657,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00658,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00659,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00660,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00661,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00662,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00663,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00664,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00665,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00666,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00667,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00668,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00669,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00670,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00671,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00672,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00673,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00674,East African Rift,train,train,retained_legacy_group,0,0
+canonical_00675,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00676,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00677,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00678,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00679,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00680,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00681,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00682,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00683,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00684,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00685,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00686,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00687,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00688,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00689,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00690,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00691,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00692,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00693,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00694,Java,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00695,Sahara,train,train,retained_legacy_group,0,0
+canonical_00696,Sahara,train,train,retained_legacy_group,0,0
+canonical_00697,Sahara,train,train,retained_legacy_group,0,0
+canonical_00698,Sahara,train,train,retained_legacy_group,0,0
+canonical_00699,Sahara,train,train,retained_legacy_group,0,0
+canonical_00700,Sahara,train,train,retained_legacy_group,0,0
+canonical_00701,Sahara,train,train,retained_legacy_group,0,0
+canonical_00702,Sahara,train,train,retained_legacy_group,0,0
+canonical_00703,Sahara,train,train,retained_legacy_group,0,0
+canonical_00704,Sahara,train,train,retained_legacy_group,0,0
+canonical_00705,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00706,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00707,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00708,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00709,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00710,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00711,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00712,Shanghai,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00713,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00714,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00715,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00716,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00717,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00718,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00719,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00720,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00721,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00722,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00723,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00724,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00725,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00726,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00727,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00728,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00729,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00730,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00731,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00732,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00733,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00734,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00735,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00736,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00737,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00738,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00739,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00740,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00741,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00742,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00743,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00744,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00745,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00746,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00747,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00748,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00749,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00750,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00751,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00752,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00753,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00754,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00755,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00756,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00757,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00758,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00759,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00760,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00761,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00762,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00763,atacama_altiplano,train,evaluation,paper_cohort,50,10
+canonical_00764,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00765,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00766,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00767,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00768,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00769,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00770,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00771,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00772,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00773,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00774,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00775,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00776,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00777,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00778,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00779,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00780,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00781,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00782,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00783,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00784,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00785,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00786,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00787,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00788,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00789,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00790,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00791,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00792,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00793,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00794,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00795,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00796,atacama_altiplano,train,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00797,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00798,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00799,patagonia_icefield,train,train,retained_legacy_group,0,0
+canonical_00800,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00801,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00802,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00803,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00804,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00805,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00806,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00807,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00808,Tokyo,validation,evaluation,paper_cohort,0,0
+canonical_00809,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00810,Tokyo,validation,evaluation,paper_cohort,0,0
+canonical_00811,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00812,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00813,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00814,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00815,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00816,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00817,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00818,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00819,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00820,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00821,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00822,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00823,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00824,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00825,Borneo,validation,evaluation,paper_cohort,50,10
+canonical_00826,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00827,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00828,Borneo,validation,evaluation,paper_cohort,50,10
+canonical_00829,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00830,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00831,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00832,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00833,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00834,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00835,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00836,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00837,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00838,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00839,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00840,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00841,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00842,Tokyo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00843,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00844,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00845,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00846,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00847,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00848,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00849,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00850,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00851,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00852,Borneo,validation,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00853,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00854,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00855,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00856,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00857,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00858,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00859,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00860,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00861,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00862,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00863,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00864,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00865,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00866,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00867,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00868,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00869,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00870,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00871,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00872,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00873,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00874,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00875,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00876,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00877,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00878,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00879,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00880,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00881,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00882,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00883,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00884,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00885,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00886,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00887,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00888,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00889,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00890,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00891,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00892,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00893,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00894,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00895,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00896,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00897,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00898,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00899,iceland,validation,validation,retained_legacy_group,0,0
+canonical_00900,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00901,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00902,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00903,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00904,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00905,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00906,Amazon floodplain,geographic_ood_test,evaluation,paper_cohort,50,10
+canonical_00907,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00908,Congo Basin,geographic_ood_test,evaluation,paper_cohort,50,10
+canonical_00909,Congo Basin,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00910,Congo Basin,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00911,Congo Basin,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00912,Congo Basin,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00913,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00914,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00915,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00916,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00917,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00918,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00919,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00920,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00921,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00922,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00923,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00924,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00925,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00926,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00927,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00928,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00929,Amazon floodplain,geographic_ood_test,evaluation,paper_cohort,0,0
+canonical_00930,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00931,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00932,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00933,Amazon floodplain,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00934,Congo Basin,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00935,Congo Basin,geographic_ood_test,evaluation,paper_cohort,50,10
+canonical_00936,Congo Basin,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00937,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00938,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00939,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00940,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00941,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00942,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00943,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00944,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00945,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00946,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00947,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00948,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00949,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00950,Congo Basin,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00951,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00952,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00953,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00954,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00955,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00956,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00957,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00958,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00959,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00960,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00961,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00962,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00963,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00964,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00965,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00966,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00967,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00968,alaska_tundra,geographic_ood_test,evaluation,paper_cohort,50,10
+canonical_00969,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00970,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00971,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00972,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00973,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00974,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00975,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00976,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00977,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00978,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00979,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00980,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00981,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00982,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00983,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00984,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00985,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00986,Guangdong,geographic_ood_test,reserve,shared_real_products,0,0
+canonical_00987,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00988,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00989,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00990,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00991,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00992,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00993,alaska_tundra,geographic_ood_test,evaluation,paper_cohort,50,10
+canonical_00994,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00995,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00996,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00997,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00998,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
+canonical_00999,alaska_tundra,geographic_ood_test,reserve,outside_planned_keys_in_reserved_group,0,0
