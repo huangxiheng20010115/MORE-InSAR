@@ -12,7 +12,7 @@
 
 MORE-InSAR lets researchers evaluate interferometric phase restoration and unwrapping separately or as a processing chain. It combines controlled simulations, measured Sentinel-1 interferograms and semi-simulated pairs with known phase increments.
 
-![Map of the 16 scene source groups and six measured regions, with fringe statistics and ten wrapped surface phase examples](assets/fig01-geographic-coverage.png)
+![Map of the 16 scene source groups and six measured regions, with fringe statistics and ten wrapped surface phase examples](https://cdn.jsdelivr.net/gh/huangxiheng20010115/MORE-InSAR@364982bb5155e545f175940b49ddce6bb71e80b7/assets/fig01-geographic-coverage.png)
 
 <p align="center"><em>Fig. 1. Geographic coverage and fringe diversity in MORE-InSAR.</em></p>
 
@@ -30,7 +30,7 @@ Each 512 × 512 base scene combines a Copernicus GLO-30 surface with two radar-d
 
 **Simulations:** each observation contains four paired complex looks. The five models are a complex Gaussian statistical control (Wishart), thermal noise, spectral mismatch, temporal decorrelation and volume scattering.
 
-![Shared terrain and radiometry, five observation models, and the corresponding products and phase references](assets/fig02-controlled-observations.png)
+![Shared terrain and radiometry, five observation models, and the corresponding products and phase references](https://cdn.jsdelivr.net/gh/huangxiheng20010115/MORE-InSAR@364982bb5155e545f175940b49ddce6bb71e80b7/assets/fig02-controlled-observations.png)
 
 <p align="center"><em>Fig. 2. From a shared scene to paired observations and references.</em></p>
 
@@ -38,7 +38,7 @@ Each 512 × 512 base scene combines a Copernicus GLO-30 surface with two radar-d
 
 **Semi-simulated pairs:** six local and six external terrain-phase injections use measured residual backgrounds from Chuanxi and Lhasa. The known quantity is the injected phase increment (Supplement S7).
 
-![Local DEM, Sentinel-1 phase, residual background, injected phase and semi-simulated observation for Chuanxi and Lhasa](assets/fig11-semi-simulation.png)
+![Local DEM, Sentinel-1 phase, residual background, injected phase and semi-simulated observation for Chuanxi and Lhasa](https://cdn.jsdelivr.net/gh/huangxiheng20010115/MORE-InSAR@364982bb5155e545f175940b49ddce6bb71e80b7/assets/fig11-semi-simulation.png)
 
 <p align="center"><em>Fig. 11. Construction of semi-simulated observations in Chuanxi and Lhasa.</em></p>
 
@@ -55,7 +55,7 @@ Use `passed` and `nested` in the observation manifest for the main and paired so
 
 ## Read a sample from the scene collection
 
-![First paired complex look, four-look products and phase references for a simulated Volume observation over the Atacama Altiplano](assets/fig03-data-products.png)
+![First paired complex look, four-look products and phase references for a simulated Volume observation over the Atacama Altiplano](https://cdn.jsdelivr.net/gh/huangxiheng20010115/MORE-InSAR@364982bb5155e545f175940b49ddce6bb71e80b7/assets/fig03-data-products.png)
 
 <p align="center"><em>Fig. 3. Atacama Altiplano, scene 00763. Volume model, target coherence 0.5, realization 91000.</em></p>
 
